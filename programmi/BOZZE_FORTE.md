@@ -81,3 +81,6 @@ Tre Reel pronti da produrre nei prossimi giorni, uno al giorno, al posto di un R
   > Isaia 41,10. «Non temere, perché io sono con te; non smarrirti, perché io sono il tuo Dio.» Questo è per te che stamattina non hai un posto dove andare. Per te che hai mandato l'ennesimo curriculum e nessuno ha risposto. Il tuo valore non l'ha deciso chi ti ha lasciato a casa. L'ha deciso Dio. E Lui non ti ha licenziato. Alzati. Dio non ha finito con te.
 - **Scene a schermo:** `*ISAIA 41,10*` · Non temere, perché io sono con te; · non smarrirti, perché io sono il tuo Dio. · Per te che stamattina non hai un posto dove andare. · Il tuo valore non l'ha deciso chi ti ha lasciato a casa. · L'ha deciso Dio. · Alzati. Dio non ha finito con te.
 - **Didascalia:** "Il tuo valore non l'ha deciso un colloquio." + "Invialo a chi sta cercando lavoro 🙏" + 5 hashtag fissi.
+
+
+**Nota del 28/11 sera:** domenica 29/11 giorno CUORE (I domenica di Avvento, Reel con voce non FORTE). Prossimo Reel FORTE con divisa: lunedì 30/11 con la bozza 4 (Gv 21,17) o 5 (Is 41,10); restano da verificare sul testo CEI 2008 prima di produrle.
