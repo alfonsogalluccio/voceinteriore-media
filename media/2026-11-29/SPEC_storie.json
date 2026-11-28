@@ -1,0 +1,27 @@
+{
+ "date": "2026-11-29",
+ "seed": 129,
+ "stories": [
+  {
+   "kicker": "I domenica di Avvento",
+   "text": "Oggi si accende\nla prima candela.\nAnche nel tuo cuore\nc'è posto per Lui.",
+   "bg": {
+    "concept": "croce",
+    "variant": 1
+   },
+   "layout": "centro",
+   "font": "serif_i"
+  },
+  {
+   "kicker": "Prima di dormire",
+   "text": "Per chi accendi\nla tua candela\nquesta settimana?",
+   "note": "Rispondi con un nome",
+   "bg": {
+    "concept": "citta",
+    "variant": 2
+   },
+   "layout": "alto",
+   "font": "sans"
+  }
+ ]
+}

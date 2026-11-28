@@ -1,0 +1,8 @@
+{"date":"2026-11-29","seed":229,
+ "stories":[
+  {"kicker":"Avvento · settimana 1 di 4","text":"Quattro domeniche\nper preparare il cuore.\nOggi si comincia:\nvegliare.","note":"Scorri","bg":{"clip":"clips/viale-alberi-nebbia-alba.mp4","darken":0.4},"layout":"alto","font":"serif"},
+  {"kicker":"Gesù dice","text":"«Quello che dico a voi,\nlo dico a tutti:\nvegliate!»","sub":"Marco 13,37","bg":{"clip":"clips/cupola-dorata-raggio-luce.mp4","darken":0.55},"layout":"centro","font":"serif_i"},
+  {"kicker":"Gesto 1 · stasera","text":"Dieci minuti\nsenza telefono\nprima di dormire.\nAffidagli la giornata.","bg":{"clip":"clips/uomo-finestra-casa-pensieri.mp4","darken":0.45},"layout":"alto","font":"serif"},
+  {"kicker":"Gesto 2 · questa settimana","text":"Chiama chi aspetta\nuna tua telefonata\nda troppo tempo.","bg":{"clip":"clips/figlia-mamma-anziana-divano.mp4","darken":0.45},"layout":"alto","font":"serif"},
+  {"kicker":"Gesto 3 · ogni sera","text":"Accendi una piccola luce\ne di' soltanto:\n«Vieni, Signore Gesù»","sub":"Apocalisse 22,20","note":"Salvalo · domenica prossima la settimana 2","bg":{"clip":"clips/luna-mare-notte.mp4","darken":0.3},"layout":"centro","font":"serif_i"}
+ ]}
