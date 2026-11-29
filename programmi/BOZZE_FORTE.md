@@ -66,7 +66,8 @@ Tre Reel pronti da produrre nei prossimi giorni, uno al giorno, al posto di un R
 ---
 ## Bozze nuove (scritte il 27/11/2026, stesse regole della divisa)
 
-## 4. Serie "Alzati" – Parte 2 · Pietro (Giovanni 21,17)
+## 4. Serie "Alzati" – Parte 2 · Pietro (Giovanni 21,17) — **usata il 2026-11-30** (solo TikTok 08:30 e Facebook 18:00: su Instagram il 30/11 c'era già il Reel "vegliate" spostato dal 29/11)
+- Note d'uso: Gv 21,17 verificato su CEI 2008 (Opus Dei: «Signore, tu conosci tutto; tu sai che ti voglio bene»; vatican.va riporta la CEI 1974 «tu sai tutto»). Voce 440 caratteri con tag (28,8 s), Reel 35 s, clip `uomo-pontile-alba` B/N rallentata 1,3x avanti-indietro, 12 scene. Aggiunto «per tre volte» alla domanda di Gesù. File: media/2026-11-30/reel_pietro.mp4. **Su Instagram non è ancora uscito:** si può usare lo stesso file nel prossimo giorno REEL (2/12) senza nuova voce, con didascalia IG nuova.
 - **Clip:** una tra `uomo-pontile-alba`, `uomo-cammina-pontile-nebbia`, `persona-riva-torrente-montagna` (darken 0,3; verificare che non si veda il volto).
 - **Testo CEI:** «Signore, tu conosci tutto; tu sai che ti voglio bene» (Gv 21,17). Verificare parola per parola prima di produrre.
 - **Voce (bozza, circa 400 caratteri con tag):**
@@ -84,3 +85,14 @@ Tre Reel pronti da produrre nei prossimi giorni, uno al giorno, al posto di un R
 
 
 **Nota del 28/11 sera:** domenica 29/11 giorno CUORE (I domenica di Avvento, Reel con voce non FORTE). Prossimo Reel FORTE con divisa: lunedì 30/11 con la bozza 4 (Gv 21,17) o 5 (Is 41,10); restano da verificare sul testo CEI 2008 prima di produrle.
+
+
+**Nota del 29/11 sera:** prossimo giorno REEL su Instagram: mercoledì 2/12. Opzioni: (a) Reel Pietro già pronto (media/2026-11-30/reel_pietro.mp4, mai uscito su IG) senza consumare voce; (b) bozza 5 (Is 41,10, lavoro), da verificare sul testo CEI 2008. Bozze libere: 5 (Is 41,10) e 6 (Is 40,31, scritta stasera); entrambe da verificare sul CEI 2008.
+
+## 6. "Verità che fa bene" · Isaia 40,31 (per chi è stanco) — bozza scritta il 29/11/2026
+- **Clip:** `uomo-albero-tramonto-campo` oppure `uomo-terrazza-mare-nuvole` (darken 0,3; verificare che non si veda il volto).
+- **Testo CEI:** «quanti sperano nel Signore riacquistano forza, mettono ali come aquile, corrono senza affannarsi, camminano senza stancarsi» (Is 40,31). **Da verificare parola per parola sul CEI 2008 prima di produrre.**
+- **Voce (bozza, circa 430 caratteri con tag):**
+  > Isaia 40,31. «Quanti sperano nel Signore riacquistano forza, mettono ali come aquile.» Non dice: quelli che non si stancano mai. Dice: quelli che sperano. Puoi essere stanco del lavoro, delle notti senza sonno, di dover essere forte per tutti. La stanchezza non è mancanza di fede. È il punto esatto dove Dio ti ridà le forze. Alzati. Dio non ha finito con te.
+- **Scene a schermo:** `*ISAIA 40,31*` · Quanti sperano nel Signore · riacquistano forza, · mettono ali come aquile. · Non dice: quelli che non si stancano mai. · Dice: quelli che sperano. · La stanchezza non è mancanza di fede. · È il punto dove Dio ti ridà le forze. · Alzati. Dio non ha finito con te.
+- **Didascalia:** "La stanchezza non è mancanza di fede." + "Invialo a chi deve essere forte per tutti 🤍" + 5 hashtag fissi.
