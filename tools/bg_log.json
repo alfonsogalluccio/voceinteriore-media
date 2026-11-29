@@ -1084,5 +1084,48 @@
   "font": "sans",
   "date": "2026-11-29",
   "item": "story_2"
+ },
+ {
+  "soggetto": "uomo in piedi in fondo a un pontile che guarda il mare all'alba",
+  "ambientazione": "lago o mare calmo",
+  "palette": "bianco e nero",
+  "luce": "alba",
+  "tono": "dark",
+  "concept": "clip:uomo-pontile-alba (B/N)",
+  "prospettiva": "video reale",
+  "composizione": "video reale",
+  "layout": "video",
+  "date": "2026-11-30",
+  "item": "reel"
+ },
+ {
+  "soggetto": "macchie di acquerello",
+  "ambientazione": "carta artistica",
+  "palette": "salvia",
+  "luce": "chiara diffusa",
+  "prospettiva": "piatta",
+  "composizione": "macchie libere",
+  "tono": "light",
+  "concept": "acquerello",
+  "variant": 1,
+  "layout": "alto",
+  "font": "serif_i",
+  "date": "2026-11-30",
+  "item": "story_1"
+ },
+ {
+  "soggetto": "gocce di pioggia sul vetro",
+  "ambientazione": "dietro una finestra, sera",
+  "palette": "blu",
+  "luce": "bokeh di luci lontane",
+  "prospettiva": "primissimo piano",
+  "composizione": "texture a tutto campo",
+  "tono": "dark",
+  "concept": "pioggia",
+  "variant": 0,
+  "layout": "centro",
+  "font": "sans",
+  "date": "2026-11-30",
+  "item": "story_2"
  }
 ]
