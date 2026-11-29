@@ -104,7 +104,7 @@ Ammessi solo i brani della libreria: Pixabay (licenza verificata) e i brani `pro
 - TikTok: `metadata.tiktok {isAiGenerated:true}`.
 - YouTube: `metadata.youtube {title (max 100 caratteri, con #shorts), categoryId:"22", privacy:"public", madeForKids:false, isAiGenerated:true}`.
 - Fare le chiamate a Buffer una alla volta, non in parallelo.
-- Orari sperimentali di partenza (Roma): Storia 1 08:00 · Reel IG 13:00 · Short YT 18:00 · Post IG 19:30 · TikTok 20:30 · Storia 2 21:00. Aggiornare in base ai report.
+- Instagram dal 29/11: vedi STRATEGIA.md sezione 13 (Storie 08:00 e 21:00 ogni giorno; a giorni alterni carosello 12:30 OPPURE Reel 19:30). Altri canali: sezioni 11-12.
 
 ## Ricerca e analisi dei profili (prima di decidere)
 - Studiare contenuti di successo di altri profili cristiani, di fede, su Gesù, motivazione e crescita personale (Reel, post, video, Storie): hook dei primi secondi, copertine, titoli, descrizioni, hashtag, durata, argomenti con più interazioni.

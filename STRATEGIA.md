@@ -329,3 +329,18 @@ Rivedere gli orari ogni lunedì nel resoconto settimanale.
 - Buffer: Instagram (6afb11adece6dfde5fe4ec9a), TikTok (6afb1233ece6dfde5fe4f23c) e **pagina Facebook VoceInteriore2025 (6b083a7b8541f09ecbafcb02, type page)**. Mai il profilo personale del proprietario.
 - YouTube tolto da Buffer: niente Short. Ogni giorno solo il post Community (immagine 1:1 + testo) che il proprietario pubblica a mano alle 09:00 (promemoria alle 08:53).
 - Facebook: Reel verticali (i Reel del giorno, con testo scritto apposta), didascalia con frase-sintesi, invito a condividere/commentare, 2-3 hashtag. Primo giorno: 26/11 (Reel FORTE Salmo 23,4 alle 18:00, Reel Luca 21,28 alle 21:00); orari da affinare con i dati.
+
+## 13. Instagram più leggero dal 29/11/2026 (decisione del proprietario) – HA LA PRECEDENZA su sezioni 8-12
+Obiettivo: non appesantire il profilo. Su Instagram ogni giorno solo:
+| Ora | Contenuto |
+|---|---|
+| 08:00 | Storia del mattino |
+| 21:00 | Storia della sera |
+| **un solo contenuto nel feed, a giorni alterni:** | |
+| 12:30 | giorno CAROSELLO: carosello 5-7 slide (orario migliore per i caroselli, dati 24-26/11) |
+| 19:30 | giorno REEL: un Reel (orario migliore per i Reel, dati 24-26/11) |
+
+- Mai carosello e Reel nello stesso giorno, niente foto singole aggiuntive nel feed. (La preghiera del mattino del proprietario resta sua e non conta.)
+- Alternanza: si guarda su Buffer cosa è uscito nel feed Instagram il giorno prima. Se ieri c'era un Reel → oggi carosello; se ieri c'era un carosello → oggi Reel. Calendario di partenza: 29/11 carosello, 30/11 Reel, 1/12 carosello, 2/12 Reel e così via.
+- I Reel FORTE con la divisa cadono nei giorni REEL di Instagram.
+- TikTok, pagina Facebook e post Community YouTube: invariati (sezioni 11-12). Il video del giorno si può comunque usare su TikTok e Facebook anche nei giorni carosello di Instagram.
