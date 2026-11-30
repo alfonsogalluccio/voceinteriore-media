@@ -80,7 +80,7 @@ def card(w, h, it, defaults, seed):
         if align == "left": ImageDraw.Draw(img).text((x, y1 + 40), it["sub"].upper(), font=font(SANS, 30), fill=kfill)
         else: spaced(img, it["sub"].upper(), SANS, 30, w // 2, y1 + 40, fill=kfill, track=6)
     if it.get("note"):
-        ny = int(h * (0.80 if layout != "basso" else 0.86)) if tall else int(h * 0.82)
+        ny = int(h * (0.80 if layout != "basso" else 0.835)) if tall else int(h * 0.82)
         if layout == "basso" and not tall: ny = int(h * 0.87)
         spaced(img, it["note"].upper(), SANS, 24, w // 2, ny, fill=fill, track=4)
     # firma: scura su sfondi chiari, chiara su scuri

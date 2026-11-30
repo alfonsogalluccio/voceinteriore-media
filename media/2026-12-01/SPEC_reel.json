@@ -1,0 +1,15 @@
+{"date":"2026-12-01","seed":601,
+ "reel":{"dur":23,"music":"proprio-fill-the-empty.mp3","music_start":60,"music_vol_with_voice":0.2,
+   "voice":"voce (ElevenLabs flow V9uAGciajyaG9iP9HChH)","voice_delay":0.6,"snap_beats":false,
+   "bg":{"clip":"clips/mano-genitore-bambino-mare.mp4","darken":0.42,"slow":1.4,"pingpong":true},
+   "cuts":[3.0,5.2,9.5,12.8,14.8,17.4,20.0],
+   "scenes":[
+    {"style":"hook","text":"Ti senti\ntroppo piccolo\nper Dio?","instant":true},
+    {"style":"hook","text":"Ascolta\ncosa dice Gesù."},
+    {"style":"verse","kicker":"Gesù oggi","text":"«Ti rendo lode, o Padre,\nSignore del cielo\ne della terra,"},
+    {"style":"verse","text":"perché hai nascosto\nqueste cose\nai sapienti e ai dotti,"},
+    {"style":"verse","text":"e le hai rivelate\nai piccoli.»","sub":"Luca 10,21"},
+    {"style":"hook","text":"Dio non aspetta\nche tu sia\nall'altezza."},
+    {"style":"hook","text":"Si rivela proprio\na chi si sente piccolo…"},
+    {"style":"hook","text":"come te.","small":"Invialo a chi si sente poco"}
+   ]}}
