@@ -344,3 +344,12 @@ Obiettivo: non appesantire il profilo. Su Instagram ogni giorno solo:
 - Alternanza: si guarda su Buffer cosa è uscito nel feed Instagram il giorno prima. Se ieri c'era un Reel → oggi carosello; se ieri c'era un carosello → oggi Reel. Calendario di partenza: 29/11 carosello, 30/11 Reel, 1/12 carosello, 2/12 Reel e così via.
 - I Reel FORTE con la divisa cadono nei giorni REEL di Instagram.
 - TikTok, pagina Facebook e post Community YouTube: invariati (sezioni 11-12). Il video del giorno si può comunque usare su TikTok e Facebook anche nei giorni carosello di Instagram.
+
+## 14. Decisioni del report del 30/11/2026
+- **Orari confermati su Instagram** (prova 24-26/11): Reel alle 19:30 (561-1.447 visualizzazioni contro 390-812 alle 13:00) e caroselli alle 12:30 (557-1.009 contro 377 del calo serale).
+- **Reel FORTE con divisa = format principale** per visualizzazioni, tempo di visione e condivisioni (IG 11,9 s medi contro 6,4 s; TikTok 1.689 visualizzazioni medie contro 884). Restano 3 a settimana.
+- **Prova TikTok al mattino 1-7/12:** i contenuti FORTE su TikTok alle 08:30 (26/11 mattino 2.201 contro 999-1.751 delle 20:30). Confronto nel report del 7/12.
+- **Facebook alle 21:00 invece delle 18:00 (1-7/12)**, con testo scritto apposta e domanda vera a cui si risponde con una parola (niente "engagement bait"). Se dopo 4 post la copertura resta sotto 100, chiedere al proprietario di controllare il post del 28/11 sulla pagina.
+- **Nei giorni CAROSELLO almeno 1 volta a settimana un post CUORE "frase-consolazione"** sul modello del 25/11 (frase concreta e tenera + versetto + invito al salvataggio: 4.136 visualizzazioni, 43 salvataggi, 5 follower).
+- **Avvento:** ogni domenica la guida "settimana N di 4"; se la domenica è giorno REEL su IG, esce come Reel slideshow.
+- **Varietà:** layout "sinistra" e "basso" almeno 3 volte a settimana; libreria musicale di soli 4 brani propri: chiedere al proprietario brani nuovi.
