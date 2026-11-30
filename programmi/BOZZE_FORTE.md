@@ -96,3 +96,6 @@ Tre Reel pronti da produrre nei prossimi giorni, uno al giorno, al posto di un R
   > Isaia 40,31. «Quanti sperano nel Signore riacquistano forza, mettono ali come aquile.» Non dice: quelli che non si stancano mai. Dice: quelli che sperano. Puoi essere stanco del lavoro, delle notti senza sonno, di dover essere forte per tutti. La stanchezza non è mancanza di fede. È il punto esatto dove Dio ti ridà le forze. Alzati. Dio non ha finito con te.
 - **Scene a schermo:** `*ISAIA 40,31*` · Quanti sperano nel Signore · riacquistano forza, · mettono ali come aquile. · Non dice: quelli che non si stancano mai. · Dice: quelli che sperano. · La stanchezza non è mancanza di fede. · È il punto dove Dio ti ridà le forze. · Alzati. Dio non ha finito con te.
 - **Didascalia:** "La stanchezza non è mancanza di fede." + "Invialo a chi deve essere forte per tutti 🤍" + 5 hashtag fissi.
+
+
+**Nota del 30/11 sera:** 1/12 giorno CAROSELLO (nessun Reel FORTE: video CUORE Lc 10,21 su TikTok e Facebook). Mercoledì 2/12 giorno REEL: su Instagram il Reel Pietro già pronto (media/2026-11-30/reel_pietro.mp4); per TikTok 08:30 e Facebook serve la bozza 5 (Is 41,10) o 6 (Is 40,31), da verificare sul CEI 2008. Residuo voce del 30/11: 237 caratteri (la voce per il 2/12 si genera domani sera con un nuovo limite di 600).
