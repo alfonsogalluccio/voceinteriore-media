@@ -1241,5 +1241,48 @@
   "layout": "video",
   "date": "2026-12-01",
   "item": "reel"
+ },
+ {
+  "soggetto": "sole sul mare",
+  "ambientazione": "mare aperto",
+  "palette": "notte lunare",
+  "luce": "riflesso sull'acqua",
+  "prospettiva": "orizzonte frontale",
+  "composizione": "orizzonte centrale",
+  "tono": "dark",
+  "concept": "mare",
+  "variant": 2,
+  "layout": "basso",
+  "font": "serif",
+  "date": "2026-12-02",
+  "item": "story_1"
+ },
+ {
+  "soggetto": "cielo stellato e via lattea",
+  "ambientazione": "collina di notte",
+  "palette": "blu notte",
+  "luce": "stelle",
+  "prospettiva": "dal basso verso il cielo",
+  "composizione": "diagonale",
+  "tono": "dark",
+  "concept": "stelle",
+  "variant": 2,
+  "layout": "centro",
+  "font": "serif_i",
+  "date": "2026-12-02",
+  "item": "story_2"
+ },
+ {
+  "soggetto": "uomo solo in piedi davanti a un albero spoglio, guarda il tramonto",
+  "ambientazione": "campo aperto",
+  "palette": "bianco e nero",
+  "luce": "tramonto",
+  "tono": "dark",
+  "concept": "clip:uomo-albero-tramonto-campo (B/N)",
+  "prospettiva": "video reale",
+  "composizione": "video reale",
+  "layout": "video",
+  "date": "2026-12-02",
+  "item": "reel"
  }
 ]

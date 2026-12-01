@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-02",
+ "seed": 602,
+ "stories": [
+  {
+   "kicker": "Vangelo di oggi",
+   "text": "«Sento compassione\nper la folla.»",
+   "note": "Matteo 15,32 · Buongiorno",
+   "bg": {
+    "concept": "mare",
+    "variant": 2
+   },
+   "layout": "basso",
+   "font": "serif"
+  },
+  {
+   "kicker": "Prima di dormire",
+   "text": "Di che cosa\nha fame stasera\nil tuo cuore?",
+   "note": "Rispondi con una parola",
+   "bg": {
+    "concept": "stelle",
+    "variant": 2
+   },
+   "layout": "centro",
+   "font": "serif_i"
+  }
+ ]
+}

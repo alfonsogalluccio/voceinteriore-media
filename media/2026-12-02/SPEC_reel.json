@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-02",
+ "seed": 602,
+ "reel": {
+  "dur": 35,
+  "music": "proprio-musica.mp3",
+  "music_start": 20,
+  "music_vol_with_voice": 0.2,
+  "voice": "voce02.mp3 (ElevenLabs, non pubblicato)",
+  "voice_delay": 0.6,
+  "snap_beats": false,
+  "particles": false,
+  "bg": {
+   "clip": "clips/uomo-albero-tramonto-campo.mp4",
+   "grade": "bn",
+   "darken": 0.34,
+   "slow": 1.3,
+   "pingpong": true
+  },
+  "cuts": [
+   3.0,
+   5.6,
+   7.7,
+   10.2,
+   12.5,
+   13.9,
+   15.4,
+   19.5,
+   21.3,
+   23.6,
+   26.2
+  ],
+  "scenes": [
+   {
+    "style": "hook",
+    "font": "impact",
+    "text": "*MATTEO 15,32*",
+    "instant": true,
+    "cy": 900
+   },
+   {
+    "style": "caption",
+    "text": "«Sento compassione\nper la folla."
+   },
+   {
+    "style": "caption",
+    "text": "Non voglio rimandarli digiuni,"
+   },
+   {
+    "style": "caption",
+    "text": "perché non vengano meno\nlungo il cammino.»"
+   },
+   {
+    "style": "caption",
+    "text": "Gesù non guarda solo\nla tua fede."
+   },
+   {
+    "style": "caption",
+    "text": "Guarda la tua fame."
+   },
+   {
+    "style": "caption",
+    "text": "Vede che sei stanco:"
+   },
+   {
+    "style": "caption",
+    "text": "del lavoro,\ndelle notti senza sonno,\ndi dover essere\nforte per tutti."
+   },
+   {
+    "style": "caption",
+    "text": "E non ti manda via vuoto."
+   },
+   {
+    "style": "caption",
+    "text": "La stanchezza\nnon è mancanza di fede."
+   },
+   {
+    "style": "caption",
+    "text": "È il punto dove Lui\nti ridà le forze."
+   },
+   {
+    "style": "caption",
+    "text": "Alzati.\nDio non ha finito con te.",
+    "size": 72
+   }
+  ]
+ }
+}
