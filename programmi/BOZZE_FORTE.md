@@ -99,3 +99,10 @@ Tre Reel pronti da produrre nei prossimi giorni, uno al giorno, al posto di un R
 
 
 **Nota del 30/11 sera:** 1/12 giorno CAROSELLO (nessun Reel FORTE: video CUORE Lc 10,21 su TikTok e Facebook). Mercoledì 2/12 giorno REEL: su Instagram il Reel Pietro già pronto (media/2026-11-30/reel_pietro.mp4); per TikTok 08:30 e Facebook serve la bozza 5 (Is 41,10) o 6 (Is 40,31), da verificare sul CEI 2008. Residuo voce del 30/11: 237 caratteri (la voce per il 2/12 si genera domani sera con un nuovo limite di 600).
+
+
+## 7. "Verità che fa bene" · Matteo 15,32 (per chi è stanco) — scritta e **usata il 2026-12-02**
+- Scritta al posto della bozza 6 perché Is 40,31 non si è potuto verificare sul CEI 2008; Mt 15,32 è il Vangelo del giorno (Opus Dei). Voce 468 caratteri con tag (28,3 s), Reel 35 s, clip `uomo-albero-tramonto-campo` B/N rallentata 1,3x avanti-indietro, 12 scene. File: media/2026-12-02/reel_compassione.mp4.
+- **Didascalia IG:** "Ti vede stanco. E non ti manda via vuoto." + "Invialo a chi deve essere forte per tutti" + 5 hashtag fissi.
+
+**Nota del 1/12 sera:** bozze libere: 5 (Is 41,10, lavoro) e 6 (Is 40,31, stanchezza: tenerla per mercoledì 9/12, quando Is 40,25-31 è la prima lettura, ma il tema "stanchezza" è appena stato usato: valutare se cambiare l'angolo). Entrambe da verificare sul CEI 2008. Riserva senza voce per IG: Reel Pietro (media/2026-11-30/reel_pietro.mp4). Prossimo giorno REEL: venerdì 4/12.
