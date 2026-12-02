@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-03",
+ "seed": 733,
+ "reel": {
+  "dur": 29,
+  "music": "proprio-the-light-that-remains.mp3",
+  "music_start": 60,
+  "music_vol_with_voice": 0.2,
+  "voice": "voce (ElevenLabs flow A0PVJLXFuiTvZYaMq8YZ)",
+  "voice_delay": 0.6,
+  "snap_beats": false,
+  "particles": false,
+  "bg": {
+   "clip": "clips/onde-cielo-tempesta.mp4",
+   "darken": 0.45,
+   "slow": 1.4,
+   "pingpong": true
+  },
+  "cuts": [
+   3.3,
+   6.55,
+   10.1,
+   13.9,
+   16.9,
+   19.6,
+   21.6,
+   24.65
+  ],
+  "scenes": [
+   {
+    "style": "hook",
+    "font": "impact",
+    "text": "*MATTEO 7,25*",
+    "instant": true
+   },
+   {
+    "style": "verse",
+    "text": "«Cadde la pioggia,\nstrariparono i fiumi,"
+   },
+   {
+    "style": "verse",
+    "text": "soffiarono i venti\ne si abbatterono\nsu quella casa,"
+   },
+   {
+    "style": "verse",
+    "text": "ma essa non cadde,\nperché era fondata\nsulla roccia.»",
+    "sub": "Matteo 7,25"
+   },
+   {
+    "style": "hook",
+    "font": "impact",
+    "text": "Non ti ha promesso\nuna vita\nsenza *tempeste*."
+   },
+   {
+    "style": "hook",
+    "font": "impact",
+    "text": "Ti ha promesso\nuna casa\nche resta\n*in piedi*."
+   },
+   {
+    "style": "hook",
+    "font": "impact",
+    "text": "La roccia\nnon sono\nle tue *forze*."
+   },
+   {
+    "style": "hook",
+    "font": "impact",
+    "text": "È la sua *Parola*,\nvissuta\nogni giorno."
+   },
+   {
+    "style": "hook",
+    "font": "impact",
+    "text": "*Alzati.*\nDio non ha finito\ncon te.",
+    "small": "Invialo a chi è nella tempesta"
+   }
+  ]
+ }
+}

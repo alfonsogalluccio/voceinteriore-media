@@ -1,0 +1,72 @@
+{
+ "date": "2026-12-03",
+ "seed": 703,
+ "stories": [
+  {
+   "text": "*MATTEO 7,25*\nLa tempesta\narriva per tutti.",
+   "note": "Scorri",
+   "bg": {
+    "clip": "clips/uomo-casa-diroccata-albero.mp4",
+    "grade": "bn",
+    "darken": 0.35
+   },
+   "layout": "basso",
+   "font": "impact"
+  },
+  {
+   "text": "Gesù non ha promesso\nuna casa\nsenza pioggia.\n\nHa promesso\nuna casa\nche non crolla.",
+   "bg": {
+    "concept": "nero",
+    "variant": 2
+   },
+   "layout": "centro",
+   "font": "serif"
+  },
+  {
+   "kicker": "Il Vangelo di oggi",
+   "text": "«Cadde la pioggia,\nstrariparono i fiumi,\nsoffiarono i venti\ne si abbatterono\nsu quella casa,\nma essa non cadde,\nperché era fondata\nsulla roccia.»",
+   "sub": "Matteo 7,25",
+   "bg": {
+    "clip": "clips/temporale-fulmini-notte.mp4",
+    "grade": "bn",
+    "darken": 0.55
+   },
+   "layout": "sinistra",
+   "font": "serif"
+  },
+  {
+   "kicker": "La roccia",
+   "text": "Non sono\nle tue forze.\nÈ la sua Parola,\nmessa in pratica\nogni giorno.",
+   "bg": {
+    "clip": "clips/scogliera-onde-bosco.mp4",
+    "grade": "bn",
+    "darken": 0.5
+   },
+   "layout": "alto",
+   "font": "serif"
+  },
+  {
+   "kicker": "Tre pietre da posare oggi",
+   "text": "1. Una preghiera\nprima del telefono.\n\n2. Una parola di Vangelo\nda vivere,\nnon solo da leggere.\n\n3. Un perdono\nche rimandi da troppo.",
+   "bg": {
+    "concept": "nero",
+    "variant": 0
+   },
+   "layout": "sinistra",
+   "font": "sans"
+  },
+  {
+   "text": "Quando arriva il vento,\nnon guardare\nquanto è forte.\nGuarda su che cosa\nsei fondato.",
+   "note": "Salvalo per quando arriva il vento",
+   "bg": {
+    "clip": "clips/arcobaleno-cielo-grigio.mp4",
+    "darken": 0.45
+   },
+   "layout": "basso",
+   "font": "serif_i",
+   "kicker": "Alzati. Dio non ha finito con te."
+  }
+ ],
+ "allow_repeat": true,
+ "repeat_reason": "slide dello stesso carosello (divisa FORTE: due fondi neri)"
+}

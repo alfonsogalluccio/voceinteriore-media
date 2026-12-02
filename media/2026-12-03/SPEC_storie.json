@@ -1,0 +1,4 @@
+{"date": "2026-12-03", "seed": 713, "stories": [
+ {"kicker": "Vangelo di oggi", "text": "«Chiunque ascolta\nqueste mie parole\ne le mette in pratica,\nsarà simile\na un uomo saggio.»", "note": "Matteo 7,24 · Buongiorno", "bg": {"concept": "bosco", "variant": 0}, "layout": "sinistra", "font": "serif_i"},
+ {"kicker": "Prima di dormire", "text": "Qual è la tua roccia\nquando arriva\nil vento?", "note": "Rispondi con una parola", "bg": {"concept": "colore", "variant": 1}, "layout": "basso", "font": "sans"}
+]}
