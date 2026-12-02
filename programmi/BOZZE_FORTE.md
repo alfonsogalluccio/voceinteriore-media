@@ -106,3 +106,5 @@ Tre Reel pronti da produrre nei prossimi giorni, uno al giorno, al posto di un R
 - **Didascalia IG:** "Ti vede stanco. E non ti manda via vuoto." + "Invialo a chi deve essere forte per tutti" + 5 hashtag fissi.
 
 **Nota del 1/12 sera:** bozze libere: 5 (Is 41,10, lavoro) e 6 (Is 40,31, stanchezza: tenerla per mercoledì 9/12, quando Is 40,25-31 è la prima lettura, ma il tema "stanchezza" è appena stato usato: valutare se cambiare l'angolo). Entrambe da verificare sul CEI 2008. Riserva senza voce per IG: Reel Pietro (media/2026-11-30/reel_pietro.mp4). Prossimo giorno REEL: venerdì 4/12.
+
+**Nota del 2/12 sera:** 3/12 giorno CAROSELLO: carosello FORTE con divisa sul Vangelo del giorno (Mt 7,25, casa sulla roccia) e video FORTE a colori con voce su TikTok/Facebook, nessuna bozza usata. Prossimo giorno REEL: venerdì 4/12 → bozza 5 (Is 41,10, lavoro; verificare sul CEI 2008) o una nuova sul Vangelo del giorno. Clip della divisa libere: 7 (usata oggi uomo-casa-diroccata-albero nel carosello).
