@@ -293,6 +293,13 @@ Aggiornato al 23/11/2026 – 286 video. Prima di caricare un video, cerca qui il
 | pxb199623 | uomo-pxb199623 | uomo in giacca e cravatta che cammina in ufficio (volto visibile) |
 | pxb282995 | uomo-pxb282995 | uomo di spalle su un sentiero nel bosco d'inverno |
 | pxb99730 | uomo-pxb99730 | uomo in silhouette inginocchiato davanti alla croce al tramonto |
+| pxb248090 | uomo-pxb248090 | (da verificare)  |
+| pxb202743 | uomo-pxb202743 | (da verificare)  |
+| pxb202753 | uomo-pxb202753 | (da verificare)  |
+| pxb212476 | uomo-pxb212476 | (da verificare)  |
+| pxb28975 | uomo-pxb28975 | (da verificare)  |
+| pxb203406 | uomo-pxb203406 | (da verificare)  |
+| pxb206272 | uomo-pxb206272 | (da verificare)  |
 
 ## Scartati (non rimandarli)
 Pixabay: pxb118768 (cascata, nessuna persona) · pxb33014 (porto dal drone) · 
