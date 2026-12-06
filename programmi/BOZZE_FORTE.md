@@ -108,3 +108,9 @@ Tre Reel pronti da produrre nei prossimi giorni, uno al giorno, al posto di un R
 **Nota del 1/12 sera:** bozze libere: 5 (Is 41,10, lavoro) e 6 (Is 40,31, stanchezza: tenerla per mercoledì 9/12, quando Is 40,25-31 è la prima lettura, ma il tema "stanchezza" è appena stato usato: valutare se cambiare l'angolo). Entrambe da verificare sul CEI 2008. Riserva senza voce per IG: Reel Pietro (media/2026-11-30/reel_pietro.mp4). Prossimo giorno REEL: venerdì 4/12.
 
 **Nota del 2/12 sera:** 3/12 giorno CAROSELLO: carosello FORTE con divisa sul Vangelo del giorno (Mt 7,25, casa sulla roccia) e video FORTE a colori con voce su TikTok/Facebook, nessuna bozza usata. Prossimo giorno REEL: venerdì 4/12 → bozza 5 (Is 41,10, lavoro; verificare sul CEI 2008) o una nuova sul Vangelo del giorno. Clip della divisa libere: 7 (usata oggi uomo-casa-diroccata-albero nel carosello).
+
+## 8. Serie "Alzati" – Parte 3 · Luca 5,24 (gli amici che aprono il tetto) — scritta e **usata il 2026-12-07**
+- Vangelo del giorno (Lc 5,17-26), verificato su Opus Dei (testo liturgico CEI 2008). Voce 434 caratteri con tag (27,4 s), Reel 35 s, due clip B/N montate: uomo-albero-solitario-alba (fermo, 1,7x) poi uomo-cammina-pontile-nebbia sull'ultimo «Alzati». Caption in alto (cy 820) per non coprire il soggetto. File: media/2026-12-07/reel_alzati_tetto.mp4.
+- **Didascalia IG:** "Se non riesci a stare in piedi, lasciati portare." + "Invialo all'amico che ti ha portato quando non ce la facevi" + 5 hashtag fissi.
+
+**Nota del 6/12:** 4-6/12 nessun contenuto (attività fallite). Bozze libere: 5 (Is 41,10, lavoro) e 6 (Is 40,31, stanchezza: tenerla per mercoledì 9/12, quando Is 40,25-31 è la prima lettura; verificare sul CEI 2008). Prossimo giorno REEL: mercoledì 9/12. Clip della divisa libere: 5 → chieste 7 clip nuove a Pixabay il 6/12 (da verificare).
