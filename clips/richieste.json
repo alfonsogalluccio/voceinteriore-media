@@ -1,3 +1,6 @@
 {
- "richieste": []
+ "richieste": [
+  {"cerca": "man walking alone rain street", "quanti": 4, "prefisso": "uomo", "tag": ["man", "rain", "walking", "alone"]},
+  {"cerca": "man hoodie silhouette sunrise hill", "quanti": 3, "prefisso": "uomo", "tag": ["man", "hoodie", "silhouette"]}
+ ]
 }

@@ -1413,5 +1413,61 @@
   "layout": "video",
   "date": "2026-12-03",
   "item": "reel"
+ },
+ {
+  "soggetto": "lago che riflette le colline",
+  "ambientazione": "lago",
+  "palette": "rosa",
+  "luce": "calma diffusa",
+  "prospettiva": "simmetrica",
+  "composizione": "specchio orizzontale",
+  "tono": "dark",
+  "concept": "lago",
+  "variant": 0,
+  "layout": "alto",
+  "font": "serif_i",
+  "date": "2026-12-07",
+  "item": "story_1"
+ },
+ {
+  "soggetto": "skyline con finestre accese",
+  "ambientazione": "città di sera",
+  "palette": "blu notte",
+  "luce": "luci della città sfocate",
+  "prospettiva": "frontale dal basso",
+  "composizione": "skyline in basso, bokeh in alto",
+  "tono": "dark",
+  "concept": "citta",
+  "variant": 0,
+  "layout": "alto",
+  "font": "sans",
+  "date": "2026-12-07",
+  "item": "story_2"
+ },
+ {
+  "soggetto": "uomo fermo di spalle accanto a un albero solitario in pianura",
+  "ambientazione": "pianura aperta",
+  "palette": "bianco e nero",
+  "luce": "prima luce del giorno",
+  "tono": "dark",
+  "concept": "clip:uomo-albero-solitario-alba (B/N)",
+  "prospettiva": "video reale",
+  "composizione": "video reale",
+  "layout": "video",
+  "date": "2026-12-07",
+  "item": "reel"
+ },
+ {
+  "soggetto": "uomo che cammina scalzo fino alla fine di un pontile nella nebbia",
+  "ambientazione": "lago nella nebbia",
+  "palette": "bianco e nero",
+  "luce": "nebbia",
+  "tono": "dark",
+  "concept": "clip:uomo-cammina-pontile-nebbia (B/N)",
+  "prospettiva": "video reale",
+  "composizione": "video reale",
+  "layout": "video",
+  "date": "2026-12-07",
+  "item": "reel"
  }
 ]

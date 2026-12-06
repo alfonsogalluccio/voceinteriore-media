@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-07",
+ "seed": 707,
+ "reel": {
+  "dur": 35,
+  "music": "proprio-musica.mp3",
+  "music_start": 25,
+  "music_vol_with_voice": 0.2,
+  "voice": "voce07.mp3 (ElevenLabs, non pubblicato)",
+  "voice_delay": 0.6,
+  "snap_beats": false,
+  "particles": false,
+  "bg": {
+   "clip": "uomo-albero-solitario-alba (0-25,35 s, rallentata 1,7x) + uomo-cammina-pontile-nebbia (0-9,8 s), montate in un file temporaneo",
+   "grade": "bn",
+   "darken": 0.4
+  },
+  "cuts": [
+   3.3,
+   7.9,
+   10.5,
+   12.9,
+   15.0,
+   17.6,
+   20.1,
+   21.6,
+   23.35,
+   25.35
+  ],
+  "scenes": [
+   {
+    "style": "hook",
+    "font": "impact",
+    "text": "*LUCA 5,24*",
+    "instant": true,
+    "cy": 900
+   },
+   {
+    "style": "caption",
+    "text": "«Alzati, prendi il tuo lettuccio\ne torna a casa tua.»",
+    "cy": 820
+   },
+   {
+    "style": "caption",
+    "text": "Quell'uomo non riusciva\nad arrivare a Gesù.",
+    "cy": 820
+   },
+   {
+    "style": "caption",
+    "text": "La folla bloccava\nogni ingresso.",
+    "cy": 820
+   },
+   {
+    "style": "caption",
+    "text": "Allora i suoi amici\nsalirono sul tetto",
+    "cy": 820
+   },
+   {
+    "style": "caption",
+    "text": "e lo calarono giù,\ndavanti a Lui.",
+    "cy": 820
+   },
+   {
+    "style": "caption",
+    "text": "Se oggi non hai la forza\ndi stare in piedi,",
+    "cy": 820
+   },
+   {
+    "style": "caption",
+    "text": "lasciati portare.",
+    "cy": 820
+   },
+   {
+    "style": "caption",
+    "text": "E se sei tu quello forte,",
+    "cy": 820
+   },
+   {
+    "style": "caption",
+    "text": "sii l'amico\nche apre il tetto.",
+    "cy": 820
+   },
+   {
+    "style": "caption",
+    "text": "Alzati.\nDio non ha finito con te.",
+    "size": 72
+   }
+  ]
+ }
+}

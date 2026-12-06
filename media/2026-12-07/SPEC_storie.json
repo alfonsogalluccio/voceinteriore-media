@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-07",
+ "seed": 708,
+ "stories": [
+  {
+   "kicker": "Vangelo di oggi",
+   "text": "«Subito egli si alzò\ndavanti a loro.»",
+   "note": "Luca 5,25 · Buongiorno",
+   "bg": {
+    "concept": "lago",
+    "variant": 0
+   },
+   "layout": "alto",
+   "font": "serif_i"
+  },
+  {
+   "kicker": "Prima di dormire",
+   "text": "Chi ha aperto il tetto\nper te, quando\nnon ce la facevi?",
+   "note": "Rispondi con un nome",
+   "bg": {
+    "concept": "citta",
+    "variant": 0
+   },
+   "layout": "alto",
+   "font": "sans"
+  }
+ ]
+}
