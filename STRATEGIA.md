@@ -353,3 +353,10 @@ Obiettivo: non appesantire il profilo. Su Instagram ogni giorno solo:
 - **Nei giorni CAROSELLO almeno 1 volta a settimana un post CUORE "frase-consolazione"** sul modello del 25/11 (frase concreta e tenera + versetto + invito al salvataggio: 4.136 visualizzazioni, 43 salvataggi, 5 follower).
 - **Avvento:** ogni domenica la guida "settimana N di 4"; se la domenica è giorno REEL su IG, esce come Reel slideshow.
 - **Varietà:** layout "sinistra" e "basso" almeno 3 volte a settimana; libreria musicale di soli 4 brani propri: chiedere al proprietario brani nuovi.
+
+## 15. Decisioni del report del 7/12/2026
+- **TikTok alle 08:30 diventa la regola** per FORTE e CUORE (prova 1-7/12: FORTE al mattino in media 4.036 visualizzazioni contro 1.689 dei FORTE serali). Le 20:30 non si usano più.
+- **Facebook, una variabile alla volta:** 7-10/12 video pubblicati come **post** (non Reel) alle 21:00. Se superano 100 di copertura si tiene il tipo post; se no, 11-13/12 si prova anche l'orario 07:00. I nostri Reel FB 30/11-3/12 hanno avuto 8-10 di copertura, mentre la preghiera del proprietario (post) il 5/12 è arrivata a 3.685.
+- **Avvento:** la settimana 2 (6/12) è saltata per il blocco delle attività. Il 13/12 (Gaudete, giorno REEL) esce la guida "settimana 3 di 4: la gioia" come Reel slideshow. 8/12 Immacolata = carosello CUORE "frase-consolazione".
+- **Esperimento 12/12:** carosello CUORE "bilancio dell'anno con Dio" (tendenza di dicembre adattata).
+- **Frase-consolazione:** la foto con frase del proprietario del 30/11 (19.192 visualizzazioni, 174 salvataggi, 69 follower) conferma il format del 25/11. Resta almeno 1 a settimana nei giorni CAROSELLO.
