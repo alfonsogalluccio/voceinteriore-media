@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-08",
+ "seed": 818,
+ "stories": [
+  {
+   "kicker": "Buona festa dell'Immacolata",
+   "text": "«Rallègrati,\npiena di grazia:\nil Signore è con te.»",
+   "note": "Luca 1,28 · Buongiorno",
+   "bg": {
+    "concept": "stelle",
+    "variant": 1
+   },
+   "layout": "alto",
+   "font": "serif_i"
+  },
+  {
+   "kicker": "Prima di dormire",
+   "text": "Qual è il sì\nche oggi\nti fa tremare?",
+   "note": "Rispondi con una parola",
+   "bg": {
+    "concept": "pioggia",
+    "variant": 1
+   },
+   "layout": "alto",
+   "font": "sans"
+  }
+ ]
+}

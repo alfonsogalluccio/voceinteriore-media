@@ -1,0 +1,14 @@
+{"date":"2026-12-08","seed":808,
+ "reel":{"dur":25,"music":"proprio-fill-the-empty.mp3","music_start":100,"music_vol_with_voice":0.2,
+   "voice":"voce (ElevenLabs flow W1MIcyZtb7E4lM80Qrcv, non pubblicata)","voice_delay":0.6,"snap_beats":false,
+   "bg":{"clip":"clips/rosario-croce-mani.mp4","darken":0.42,"slow":1.4,"pingpong":true},
+   "cuts":[3.0,6.7,10.6,14.3,16.9,20.1],
+   "scenes":[
+    {"style":"hook","text":"Maria\nfu turbata.","small":"Luca 1,29","instant":true},
+    {"style":"hook","text":"Quando l'angelo\nle parlò,\nfu molto turbata."},
+    {"style":"hook","text":"Non aveva tutto chiaro.\nNon sapeva\ncome sarebbe andata."},
+    {"style":"verse","kicker":"Eppure rispose","text":"«Ecco la serva\ndel Signore:"},
+    {"style":"verse","text":"avvenga per me\nsecondo\nla tua parola.»","sub":"Luca 1,38"},
+    {"style":"hook","text":"Anche tu\npuoi tremare…\ne fidarti lo stesso."},
+    {"style":"hook","text":"Il tuo sì\nnon deve essere perfetto.\nDeve essere tuo.","small":"Invialo a chi ha paura di dire sì"}
+   ]}}

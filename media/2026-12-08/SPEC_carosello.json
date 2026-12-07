@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-08",
+ "seed": 812,
+ "stories": [
+  {
+   "kicker": "Per chi ha paura di sbagliare",
+   "text": "Non devi avere\ntutto chiaro\nper dire sì a Dio.",
+   "note": "Scorri",
+   "bg": {
+    "clip": "clips/fiume-bosco-raggi.mp4",
+    "darken": 0.5
+   },
+   "layout": "basso",
+   "font": "serif"
+  },
+  {
+   "kicker": "Il Vangelo di oggi",
+   "text": "«A queste parole\nella fu molto turbata\ne si domandava\nche senso avesse\nun saluto come questo.»",
+   "sub": "Luca 1,29",
+   "bg": {
+    "clip": "clips/mare-nuvole-sole.mp4",
+    "darken": 0.5
+   },
+   "layout": "sinistra",
+   "font": "serif_i"
+  },
+  {
+   "kicker": "Anche Maria",
+   "text": "Non le fu tolto\nil turbamento.\nLe fu data\nuna Parola:\n«Non temere, Maria.»",
+   "sub": "Luca 1,30",
+   "bg": {
+    "clip": "clips/valle-nebbia-cascata-vette.mp4",
+    "darken": 0.5
+   },
+   "layout": "alto",
+   "font": "serif"
+  },
+  {
+   "kicker": "E rispose",
+   "text": "«Ecco la serva\ndel Signore:\navvenga per me\nsecondo la tua parola.»",
+   "sub": "Luca 1,38",
+   "bg": {
+    "concept": "croce",
+    "variant": 0
+   },
+   "layout": "centro",
+   "font": "serif_i"
+  },
+  {
+   "kicker": "Per te, oggi",
+   "text": "Puoi tremare\ne fidarti\nnello stesso momento.\nIl tuo sì non deve\nessere perfetto.\nDeve essere tuo.",
+   "note": "Salvalo per quando avrai paura di dire sì",
+   "bg": {
+    "clip": "clips/alba-erba-alta-sole.mp4",
+    "darken": 0.55
+   },
+   "layout": "basso",
+   "font": "serif_i"
+  }
+ ]
+}
