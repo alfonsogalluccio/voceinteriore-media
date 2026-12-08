@@ -114,3 +114,9 @@ Tre Reel pronti da produrre nei prossimi giorni, uno al giorno, al posto di un R
 - **Didascalia IG:** "Se non riesci a stare in piedi, lasciati portare." + "Invialo all'amico che ti ha portato quando non ce la facevi" + 5 hashtag fissi.
 
 **Nota del 6/12:** 4-6/12 nessun contenuto (attività fallite). Bozze libere: 5 (Is 41,10, lavoro) e 6 (Is 40,31, stanchezza: tenerla per mercoledì 9/12, quando Is 40,25-31 è la prima lettura; verificare sul CEI 2008). Prossimo giorno REEL: mercoledì 9/12. Clip della divisa libere: 5 → chieste 7 clip nuove a Pixabay il 6/12 (da verificare).
+
+## 9. "Verità che fa bene" · Matteo 11,28 (il giogo si porta in due) — scritta e **usata il 2026-12-09**
+- Vangelo del giorno (Mt 11,28-30), verificato su Opus Dei (testo liturgico CEI 2008). Scritta al posto della bozza 6 (Is 40,31): la stanchezza era già stata trattata il 2/12 e nella preghiera del proprietario dell'8/12, quindi angolo nuovo sul "giogo". Voce 457 caratteri con tag (29,1 s), Reel 35 s, due clip B/N: persona-riva-torrente-montagna (1,7x) → uomo-pxb202753 (1,2x) su «Dall'altra parte del giogo c'è Lui». Caption cy 700. File: media/2026-12-09/reel_giogo.mp4.
+- **Didascalia IG:** "Un giogo non si porta da soli." + "Invialo a chi porta tutto sulle sue spalle" + 5 hashtag fissi.
+
+**Nota dell'8/12 sera:** bozze libere: 5 (Is 41,10, lavoro) e 6 (Is 40,31; da verificare sul CEI 2008). Prossimi giorni REEL: venerdì 11/12 e domenica 13/12 (guida Avvento settimana 3, Gaudete). Clip della divisa libere: 6.
