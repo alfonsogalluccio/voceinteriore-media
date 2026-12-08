@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-09",
+ "seed": 919,
+ "stories": [
+  {
+   "kicker": "Vangelo di oggi",
+   "text": "«Il mio giogo\ninfatti è dolce\ne il mio peso leggero.»",
+   "note": "Matteo 11,30 · Buongiorno",
+   "bg": {
+    "concept": "bosco",
+    "variant": 2
+   },
+   "layout": "sinistra",
+   "font": "serif_i"
+  },
+  {
+   "kicker": "Prima di dormire",
+   "text": "Quale peso\nstai portando\nda solo?",
+   "note": "Rispondi con una parola",
+   "bg": {
+    "concept": "acquerello",
+    "variant": 0
+   },
+   "layout": "centro",
+   "font": "sans"
+  }
+ ]
+}

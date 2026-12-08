@@ -1,0 +1,97 @@
+{
+ "date": "2026-12-09",
+ "seed": 909,
+ "reel": {
+  "dur": 35,
+  "music": "proprio-musica.mp3",
+  "music_start": 60,
+  "music_vol_with_voice": 0.2,
+  "voice": "voce09.mp3 (ElevenLabs, non pubblicato)",
+  "voice_delay": 0.6,
+  "snap_beats": false,
+  "particles": false,
+  "bg": {
+   "clip": "persona-riva-torrente-montagna (0-14,5 s, rallentata 1,7x) + uomo-pxb202753 (0-9 s, rallentata 1,2x), montate in un file temporaneo",
+   "grade": "bn",
+   "darken": 0.4
+  },
+  "cuts": [
+   3.4,
+   7.8,
+   9.95,
+   12.25,
+   14.7,
+   16.8,
+   18.1,
+   21.85,
+   23.6,
+   24.65,
+   27.2
+  ],
+  "scenes": [
+   {
+    "style": "hook",
+    "font": "impact",
+    "text": "*MATTEO 11,28*",
+    "instant": true,
+    "cy": 760
+   },
+   {
+    "style": "caption",
+    "text": "«Venite a me, voi tutti\nche siete stanchi e oppressi,",
+    "cy": 700
+   },
+   {
+    "style": "caption",
+    "text": "e io vi darò ristoro.»",
+    "cy": 700
+   },
+   {
+    "style": "caption",
+    "text": "Non ti ha detto:\nsmetti di portare.",
+    "cy": 700
+   },
+   {
+    "style": "caption",
+    "text": "Ti ha detto:\nprendi il mio giogo.",
+    "cy": 700
+   },
+   {
+    "style": "caption",
+    "text": "E un giogo\nnon si porta da soli.",
+    "cy": 700
+   },
+   {
+    "style": "caption",
+    "text": "Si porta in due.",
+    "cy": 700
+   },
+   {
+    "style": "caption",
+    "text": "Tu tiri avanti la casa,\nil lavoro, i figli, i conti…",
+    "cy": 700
+   },
+   {
+    "style": "caption",
+    "text": "e pensi che tocchi\nsolo a te.",
+    "cy": 700
+   },
+   {
+    "style": "caption",
+    "text": "Non è così.",
+    "cy": 700
+   },
+   {
+    "style": "caption",
+    "text": "Dall'altra parte del giogo\nc'è Lui.",
+    "cy": 700
+   },
+   {
+    "style": "caption",
+    "text": "Alzati.\nDio non ha finito con te.",
+    "size": 72,
+    "cy": 700
+   }
+  ]
+ }
+}
