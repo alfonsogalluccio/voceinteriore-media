@@ -1,0 +1,8 @@
+{"date":"2026-12-10","seed":1210,
+ "stories":[
+  {"kicker":"Per chi si sente piccolo","text":"Dio non ti chiede\ndi essere grande.\nTi prende\nper mano.","note":"Scorri","bg":{"clip":"clips/bambini-mano-albero-autunno.mp4","frame_t":6.0,"darken":0.5},"layout":"basso","font":"serif"},
+  {"kicker":"La prima lettura di oggi","text":"«Io sono il Signore,\ntuo Dio,\nche ti tengo\nper la destra\ne ti dico:\nNon temere,\nio ti vengo in aiuto.»","sub":"Isaia 41,13","bg":{"concept":"carta","variant":1},"layout":"sinistra","font":"serif_i"},
+  {"kicker":"E subito dopo","text":"«Non temere,\nvermiciattolo\ndi Giacobbe.»\nDio vede\nquanto ti senti piccolo.\nE non se ne va.","sub":"Isaia 41,14","bg":{"concept":"nero","variant":1},"layout":"centro","font":"serif"},
+  {"kicker":"Il Vangelo di oggi","text":"«Il più piccolo\nnel regno dei cieli\nè più grande di lui.»","sub":"Matteo 11,11","bg":{"clip":"clips/mamma-figlia-mano-spiaggia.mp4","frame_t":6.0,"darken":0.55},"layout":"alto","font":"serif"},
+  {"kicker":"Per te, oggi","text":"Non conta\nquanto sei forte.\nConta chi ti tiene\nla mano.","note":"Salvalo per il giorno in cui ti sentirai piccolo","bg":{"concept":"candela","variant":1},"layout":"alto","font":"serif_i"}
+ ]}

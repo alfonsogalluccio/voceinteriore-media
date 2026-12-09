@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-10",
+ "seed": 1010,
+ "reel": {
+  "dur": 26,
+  "music": "proprio-per-mamma.mp3",
+  "music_start": 40,
+  "music_vol_with_voice": 0.2,
+  "voice": "voce (ElevenLabs flow uuCjRabUf4jSlZlKUlWy, non pubblicata)",
+  "voice_delay": 0.6,
+  "snap_beats": false,
+  "bg": {
+   "clip": "clips/papa-figli-mano-parco.mp4",
+   "darken": 0.45,
+   "slow": 1.75,
+   "pingpong": true
+  },
+  "cuts": [
+   3.5,
+   6.0,
+   10.9,
+   15.65,
+   18.5,
+   22.1
+  ],
+  "scenes": [
+   {
+    "style": "hook",
+    "text": "Ti senti\npiccolo?",
+    "small": "Isaia 41,13",
+    "instant": true
+   },
+   {
+    "style": "hook",
+    "text": "Ci sono giorni\nin cui ti senti\npiccolo."
+   },
+   {
+    "style": "hook",
+    "text": "Davanti\na una diagnosi,\na un affitto\nda pagare,\na un mese\nche non finisce."
+   },
+   {
+    "style": "verse",
+    "kicker": "Dio ti dice",
+    "text": "«Io sono il Signore,\ntuo Dio, che ti tengo\nper la destra\ne ti dico:"
+   },
+   {
+    "style": "verse",
+    "text": "Non temere,\nio ti vengo\nin aiuto.»"
+   },
+   {
+    "style": "hook",
+    "text": "Non ti ha chiesto\ndi diventare\ngrande.\nTi ha preso\nper mano."
+   },
+   {
+    "style": "hook",
+    "text": "E chi è tenuto\nper mano…\nnon deve farcela\nda solo.",
+    "small": "Invialo a chi oggi si sente piccolo"
+   }
+  ]
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-10",
+ "seed": 1220,
+ "stories": [
+  {
+   "text": "Buongiorno.\nOggi non devi\nessere forte.\nDio ti tiene\nper la destra.",
+   "note": "Isaia 41,13",
+   "bg": {
+    "concept": "montagne",
+    "variant": 2
+   },
+   "layout": "basso",
+   "font": "serif_i"
+  },
+  {
+   "kicker": "Prima di dormire",
+   "text": "Che cosa oggi\nti ha fatto sentire\npiccolo?",
+   "note": "Rispondi con una parola",
+   "bg": {
+    "concept": "colore",
+    "variant": 2
+   },
+   "layout": "grande",
+   "font": "sans"
+  }
+ ]
+}
