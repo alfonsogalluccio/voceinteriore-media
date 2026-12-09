@@ -120,3 +120,5 @@ Tre Reel pronti da produrre nei prossimi giorni, uno al giorno, al posto di un R
 - **Didascalia IG:** "Un giogo non si porta da soli." + "Invialo a chi porta tutto sulle sue spalle" + 5 hashtag fissi.
 
 **Nota dell'8/12 sera:** bozze libere: 5 (Is 41,10, lavoro) e 6 (Is 40,31; da verificare sul CEI 2008). Prossimi giorni REEL: venerdì 11/12 e domenica 13/12 (guida Avvento settimana 3, Gaudete). Clip della divisa libere: 6.
+
+**Nota del 9/12 sera:** 10/12 giorno CAROSELLO (carosello e video CUORE su Is 41,13 "ti tengo per la destra"), nessuna bozza usata. Bozze libere: 5 (Is 41,10, lavoro; verificare il CEI 2008 parola per parola – il 9/12 l'edizione 2008 di Isaia 41 non era leggibile online, solo quella su vatican.va) e 6 (Is 40,31). Prossimi giorni REEL: venerdì 11/12 e domenica 13/12 (guida Avvento settimana 3, Gaudete). Clip della divisa libere: 6.
