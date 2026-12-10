@@ -1,6 +1,3 @@
 {
- "richieste": [
-  {"cerca": "man praying alone church back", "quanti": 4, "prefisso": "uomo", "tag": ["man", "prayer", "praying", "church"]},
-  {"cerca": "man sitting alone bench back view", "quanti": 4, "prefisso": "uomo", "tag": ["man", "alone", "lonely", "sitting"]}
- ]
+ "richieste": []
 }

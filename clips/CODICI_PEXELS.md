@@ -299,6 +299,14 @@ Aggiornato al 23/11/2026 – 286 video. Prima di caricare un video, cerca qui il
 | pxb28975 | uomo-pxb28975 | mare di nuvole al tramonto visto dall'alto (timelapse), un traliccio al bordo |
 | pxb203406 | uomo-pxb203406 | catene di montagne in silhouette sotto un cielo rosso al tramonto |
 | pxb206272 | uomo-pxb206272 | sole che tramonta sul mare con una barca all'orizzonte |
+| pxb245582 | uomo-pxb245582 | (da verificare)  |
+| pxb212477 | uomo-pxb212477 | (da verificare)  |
+| pxb245583 | uomo-pxb245583 | (da verificare)  |
+| pxb210786 | uomo-pxb210786 | (da verificare)  |
+| pxb298105 | uomo-pxb298105 | (da verificare)  |
+| pxb231147 | uomo-pxb231147 | (da verificare)  |
+| pxb125431 | uomo-pxb125431 | (da verificare)  |
+| pxb160975 | uomo-pxb160975 | (da verificare)  |
 
 ## Scartati (non rimandarli)
 - pxb248090 (6/12/2026): immagine generata con IA, insegne di negozi
