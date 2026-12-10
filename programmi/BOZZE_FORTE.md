@@ -122,3 +122,9 @@ Tre Reel pronti da produrre nei prossimi giorni, uno al giorno, al posto di un R
 **Nota dell'8/12 sera:** bozze libere: 5 (Is 41,10, lavoro) e 6 (Is 40,31; da verificare sul CEI 2008). Prossimi giorni REEL: venerdì 11/12 e domenica 13/12 (guida Avvento settimana 3, Gaudete). Clip della divisa libere: 6.
 
 **Nota del 9/12 sera:** 10/12 giorno CAROSELLO (carosello e video CUORE su Is 41,13 "ti tengo per la destra"), nessuna bozza usata. Bozze libere: 5 (Is 41,10, lavoro; verificare il CEI 2008 parola per parola – il 9/12 l'edizione 2008 di Isaia 41 non era leggibile online, solo quella su vatican.va) e 6 (Is 40,31). Prossimi giorni REEL: venerdì 11/12 e domenica 13/12 (guida Avvento settimana 3, Gaudete). Clip della divisa libere: 6.
+
+## 10. "Verità che fa bene" · Matteo 11,19 (non devi accontentare tutti) — scritta e **usata il 2026-12-11**
+- Vangelo del giorno (Mt 11,16-19), verificato su Opus Dei (testo liturgico CEI 2008). Voce 443 caratteri con tag (28,5 s), Reel 35 s, due clip B/N: persona-albero-bianconero (2x, a capo chino) → uomo-pxb202743 (1x) su «Le chiacchiere passano». Caption cy 700. File: media/2026-12-11/reel_non_piacere_a_tutti.mp4.
+- **Didascalia IG:** "Nemmeno Lui ha accontentato tutti." + "Invialo a chi vive col fiato sospeso per il giudizio degli altri" + 5 hashtag fissi.
+
+**Nota del 10/12 sera:** bozze libere: 5 (Is 41,10, lavoro: il 10/12 è già uscito Is 41,13 "ti tengo per la destra", quindi aspettare almeno fino a gennaio) e 6 (Is 40,31; da verificare sul CEI 2008). Idea nuova: Is 43,2 («Se dovrai attraversare le acque…», da verificare sul CEI 2008). Prossimi giorni REEL: domenica 13/12 (guida Avvento settimana 3, Reel slideshow) e martedì 15/12. Clip della divisa libere: 8 (4 nuove verificate il 10/12).
