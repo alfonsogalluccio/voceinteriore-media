@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-11",
+ "seed": 1121,
+ "stories": [
+  {
+   "text": "Buongiorno.\nOggi non devi\npiacere a tutti.\nDevi solo\ncamminare con Lui.",
+   "note": "Invialo a chi vive col fiato sospeso",
+   "bg": {
+    "concept": "grano",
+    "variant": 2
+   },
+   "layout": "alto",
+   "font": "serif_i"
+  },
+  {
+   "kicker": "Prima di dormire",
+   "text": "Il giudizio di chi\nti pesa di più?",
+   "note": "Rispondi con una parola",
+   "bg": {
+    "concept": "mare",
+    "variant": 0
+   },
+   "layout": "basso",
+   "font": "sans"
+  }
+ ]
+}

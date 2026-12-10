@@ -1,0 +1,91 @@
+{
+ "date": "2026-12-11",
+ "seed": 1111,
+ "reel": {
+  "dur": 35,
+  "music": "proprio-musica.mp3",
+  "music_start": 22,
+  "music_vol_with_voice": 0.2,
+  "voice": "voce11.mp3 (ElevenLabs, non pubblicato)",
+  "voice_delay": 0.6,
+  "snap_beats": false,
+  "particles": false,
+  "bg": {
+   "clip": "persona-albero-bianconero (rallentata 2x avanti-indietro, 0-22,6 s) + uomo-pxb202743 (2-15 s, 1x), montate in un file temporaneo",
+   "grade": "bn",
+   "darken": 0.4
+  },
+  "cuts": [
+   3.0,
+   5.85,
+   7.95,
+   10.65,
+   13.6,
+   15.95,
+   19.2,
+   22.6,
+   25.0,
+   26.6
+  ],
+  "scenes": [
+   {
+    "style": "hook",
+    "font": "impact",
+    "text": "*MATTEO 11,19*",
+    "instant": true,
+    "cy": 760
+   },
+   {
+    "style": "caption",
+    "text": "«Ma la sapienza è stata\nriconosciuta giusta",
+    "cy": 700
+   },
+   {
+    "style": "caption",
+    "text": "per le opere\nche essa compie.»",
+    "cy": 700
+   },
+   {
+    "style": "caption",
+    "text": "Di Giovanni dicevano:\n«È indemoniato».",
+    "cy": 700
+   },
+   {
+    "style": "caption",
+    "text": "Di Gesù: «un mangione\ne un beone».",
+    "cy": 700
+   },
+   {
+    "style": "caption",
+    "text": "Nemmeno Lui\nha accontentato tutti.",
+    "cy": 700
+   },
+   {
+    "style": "caption",
+    "text": "E tu ti consumi\nper non deludere nessuno:",
+    "cy": 700
+   },
+   {
+    "style": "caption",
+    "text": "il collega, il parente,\nchi giudica da lontano.",
+    "cy": 700
+   },
+   {
+    "style": "caption",
+    "text": "Le chiacchiere passano.",
+    "cy": 700
+   },
+   {
+    "style": "caption",
+    "text": "Le opere restano.",
+    "cy": 700
+   },
+   {
+    "style": "caption",
+    "text": "Alzati.\nDio non ha finito con te.",
+    "size": 72,
+    "cy": 700
+   }
+  ]
+ }
+}
