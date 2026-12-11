@@ -128,3 +128,5 @@ Tre Reel pronti da produrre nei prossimi giorni, uno al giorno, al posto di un R
 - **Didascalia IG:** "Nemmeno Lui ha accontentato tutti." + "Invialo a chi vive col fiato sospeso per il giudizio degli altri" + 5 hashtag fissi.
 
 **Nota del 10/12 sera:** bozze libere: 5 (Is 41,10, lavoro: il 10/12 è già uscito Is 41,13 "ti tengo per la destra", quindi aspettare almeno fino a gennaio) e 6 (Is 40,31; da verificare sul CEI 2008). Idea nuova: Is 43,2 («Se dovrai attraversare le acque…», da verificare sul CEI 2008). Prossimi giorni REEL: domenica 13/12 (guida Avvento settimana 3, Reel slideshow) e martedì 15/12. Clip della divisa libere: 8 (4 nuove verificate il 10/12).
+
+**Nota dell'11/12 sera:** 12/12 giorno CAROSELLO (carosello e video CUORE "Dio è passato nel tuo anno", Mt 17,12), nessuna bozza usata. Bozze libere: 5 (Is 41,10, lavoro; verificare il CEI 2008) e 6 (Is 40,31). Prossimo giorno REEL: domenica 13/12 = guida Avvento settimana 3 (Gaudete) come Reel slideshow; poi martedì 15/12 Reel FORTE con divisa. Clip della divisa libere: 8.
