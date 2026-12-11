@@ -1,0 +1,5 @@
+{"date":"2026-12-12","seed":1312,
+ "stories":[
+  {"text":"Buongiorno.\nOggi guarda bene:\nDio passa anche\nnelle cose piccole.","note":"Invialo a chi ti ha fatto compagnia quest'anno","bg":{"concept":"finestra","variant":1},"layout":"sinistra","font":"serif_i"},
+  {"kicker":"Prima di dormire","text":"Dove hai visto Dio\nquest'anno?","note":"Rispondi con una parola","bg":{"concept":"stelle","variant":2},"layout":"centro","font":"sans"}
+ ]}

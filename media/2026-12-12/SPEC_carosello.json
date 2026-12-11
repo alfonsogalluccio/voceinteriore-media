@@ -1,0 +1,10 @@
+{"date":"2026-12-12","seed":1212,
+ "stories":[
+  {"kicker":"Il bilancio del tuo anno","text":"Dio è passato\nnel tuo anno.\nL'hai riconosciuto?","note":"Scorri","bg":{"clip":"clips/binari-treno-citta.mp4","frame_t":6.0,"darken":0.5},"layout":"alto","font":"serif"},
+  {"kicker":"Il Vangelo di oggi","text":"«Elia è già venuto\ne non l'hanno\nriconosciuto.»","sub":"Matteo 17,12","bg":{"concept":"nero","variant":2},"layout":"centro","font":"serif_i"},
+  {"kicker":"Era lì","text":"quella mattina\nin cui hai fatto\ncolazione da solo\ne nessuno ti ha chiesto\ncome stavi.","bg":{"clip":"clips/uomo-colazione-solo.mp4","frame_t":6.0,"darken":0.55},"layout":"alto","font":"serif"},
+  {"kicker":"Era lì","text":"in quella stanza\nd'ospedale,\nmentre stringevi\nuna mano\ne non sapevi\ncosa dire.","bg":{"clip":"clips/medico-paziente-ospedale.mp4","frame_t":6.0,"darken":0.55},"layout":"alto","font":"serif_i"},
+  {"kicker":"Era lì","text":"nell'amica\nche si è seduta\naccanto a te\nsenza fare domande.","bg":{"clip":"clips/amica-consola-tristezza.mp4","frame_t":4.0,"darken":0.5},"layout":"basso","font":"serif"},
+  {"kicker":"Era lì","text":"anche a tavola,\naccanto a quella\nsedia vuota.","bg":{"concept":"candela","variant":0},"layout":"alto","font":"serif_i"},
+  {"kicker":"Il tuo bilancio","text":"Non l'hai sempre\nriconosciuto.\nMa c'era.\nE c'è anche adesso.","note":"Salvalo e rileggilo il 31 dicembre","bg":{"clip":"clips/ponte-neve-bosco.mp4","frame_t":6.0,"darken":0.5},"layout":"centro","font":"serif"}
+ ]}

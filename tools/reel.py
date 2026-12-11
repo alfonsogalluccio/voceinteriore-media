@@ -45,7 +45,7 @@ class Scene:
         lt = t - self.t0; out = 1 - ease((t - (self.t1 - 0.35)) / 0.35) if t > self.t1 - 0.35 else 1
         n = len(self.words)
         for i, (wd, x, y) in enumerate(self.words):
-            if self.s.get("instant") and i < 3: a = out
+            if self.s.get("instant") and i < self.s.get("instant_n", 3): a = out
             else: a = ease((lt - self.reveal * i / max(1, n)) / 0.28) * out
             if a <= 0: continue
             dy = (1 - a) * 22

@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-12",
+ "seed": 1412,
+ "reel": {
+  "dur": 29,
+  "music": "proprio-per-mamma.mp3",
+  "music_start": 120,
+  "music_vol_with_voice": 0.2,
+  "voice": "/tmp/claude-0/-home-claude-voceinteriore-media/ad22a9b1-e239-5f55-8986-3cf9b67912c7/scratchpad/voce_1212.mp3",
+  "voice_delay": 0.6,
+  "snap_beats": false,
+  "bg": {
+   "clip": "clips/uomo-ombrello-neve.mp4",
+   "darken": 0.58,
+   "slow": 1.6,
+   "pingpong": true
+  },
+  "cuts": [
+   3.0,
+   5.2,
+   10.6,
+   14.3,
+   18.5,
+   22.2,
+   24.3,
+   25.6
+  ],
+  "scenes": [
+   {
+    "style": "hook",
+    "text": "Dio è passato\nnel tuo anno…",
+    "small": "Matteo 17,12",
+    "instant": true,
+    "instant_n": 6
+   },
+   {
+    "style": "hook",
+    "text": "…e forse non l'hai\nriconosciuto."
+   },
+   {
+    "style": "verse",
+    "text": "«Elia è già venuto\ne non l'hanno\nriconosciuto.»",
+    "sub": "Matteo 17,12",
+    "kicker": "Il Vangelo di oggi"
+   },
+   {
+    "style": "hook",
+    "text": "Era lì,\nquella mattina\nin cui hai fatto\ncolazione da solo."
+   },
+   {
+    "style": "hook",
+    "text": "Era lì,\nin quella stanza\nd'ospedale,\nmentre stringevi\nuna mano."
+   },
+   {
+    "style": "hook",
+    "text": "Era lì, a tavola,\naccanto a quella\nsedia vuota."
+   },
+   {
+    "style": "hook",
+    "text": "Non l'hai sempre\nriconosciuto."
+   },
+   {
+    "style": "hook",
+    "text": "Ma c'era."
+   },
+   {
+    "style": "hook",
+    "text": "E c'è\nanche adesso.",
+    "small": "Invialo a chi quest'anno ti è stato accanto"
+   }
+  ]
+ }
+}
