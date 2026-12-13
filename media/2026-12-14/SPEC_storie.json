@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-14",
+ "seed": 1214,
+ "stories": [
+  {
+   "kicker": "Buongiorno",
+   "text": "Anche quando\nnon vedi la strada,\nLui la vede.",
+   "note": "Invialo a chi cammina al buio",
+   "bg": {
+    "concept": "sentiero",
+    "variant": 2
+   },
+   "layout": "basso",
+   "font": "serif_i"
+  },
+  {
+   "kicker": "Prima di dormire",
+   "text": "Qual è la notte\nche stai attraversando?",
+   "note": "Rispondi con una parola: preghiamo per te",
+   "bg": {
+    "concept": "pioggia",
+    "variant": 2
+   },
+   "layout": "sinistra",
+   "font": "sans"
+  }
+ ]
+}

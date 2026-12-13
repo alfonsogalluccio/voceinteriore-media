@@ -1,0 +1,91 @@
+{
+ "date": "2026-12-14",
+ "seed": 1214,
+ "reel": {
+  "dur": 35,
+  "music": "proprio-musica.mp3",
+  "music_start": 25,
+  "music_vol_with_voice": 0.2,
+  "voice": "voce14.mp3 (ElevenLabs, non pubblicato)",
+  "voice_delay": 0.6,
+  "snap_beats": false,
+  "particles": false,
+  "bg": {
+   "clip": "uomo-pxb160975 (1,7x, 0-18,7 s) + uomo-pxb298105 (3-15 s, 1,36x), montate in un file temporaneo",
+   "grade": "bn",
+   "darken": 0.5
+  },
+  "cuts": [
+   3.1,
+   5.3,
+   7.95,
+   10.05,
+   12.0,
+   13.8,
+   16.75,
+   18.7,
+   21.75,
+   24.3
+  ],
+  "scenes": [
+   {
+    "style": "hook",
+    "font": "impact",
+    "text": "*GIOVANNI 1,5*",
+    "instant": true,
+    "cy": 760
+   },
+   {
+    "style": "caption",
+    "text": "«La luce splende\nnelle tenebre",
+    "cy": 700
+   },
+   {
+    "style": "caption",
+    "text": "e le tenebre\nnon l'hanno vinta.»",
+    "cy": 700
+   },
+   {
+    "style": "caption",
+    "text": "Non dice\nche il buio non c'è.",
+    "cy": 700
+   },
+   {
+    "style": "caption",
+    "text": "Dice che non ha vinto.",
+    "cy": 700
+   },
+   {
+    "style": "caption",
+    "text": "Forse stanotte non dormi:",
+    "cy": 700
+   },
+   {
+    "style": "caption",
+    "text": "un conto che non torna,\nun esame da ritirare,",
+    "cy": 700
+   },
+   {
+    "style": "caption",
+    "text": "una casa\ntroppo silenziosa.",
+    "cy": 700
+   },
+   {
+    "style": "caption",
+    "text": "Nessuna notte\nè più forte di Lui.",
+    "cy": 700
+   },
+   {
+    "style": "caption",
+    "text": "Tu cammina.\nLa luce è già accesa.",
+    "cy": 700
+   },
+   {
+    "style": "caption",
+    "text": "Alzati.\nDio non ha finito con te.",
+    "size": 72,
+    "cy": 700
+   }
+  ]
+ }
+}
