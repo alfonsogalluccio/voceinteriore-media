@@ -130,3 +130,12 @@ Tre Reel pronti da produrre nei prossimi giorni, uno al giorno, al posto di un R
 **Nota del 10/12 sera:** bozze libere: 5 (Is 41,10, lavoro: il 10/12 è già uscito Is 41,13 "ti tengo per la destra", quindi aspettare almeno fino a gennaio) e 6 (Is 40,31; da verificare sul CEI 2008). Idea nuova: Is 43,2 («Se dovrai attraversare le acque…», da verificare sul CEI 2008). Prossimi giorni REEL: domenica 13/12 (guida Avvento settimana 3, Reel slideshow) e martedì 15/12. Clip della divisa libere: 8 (4 nuove verificate il 10/12).
 
 **Nota dell'11/12 sera:** 12/12 giorno CAROSELLO (carosello e video CUORE "Dio è passato nel tuo anno", Mt 17,12), nessuna bozza usata. Bozze libere: 5 (Is 41,10, lavoro; verificare il CEI 2008) e 6 (Is 40,31). Prossimo giorno REEL: domenica 13/12 = guida Avvento settimana 3 (Gaudete) come Reel slideshow; poi martedì 15/12 Reel FORTE con divisa. Clip della divisa libere: 8.
+
+**Nota del 12-13/12:** il 13/12 nessun contenuto (attività serale del 12/12 senza traccia). 14/12 giorno REEL.
+
+## 11. "Per chi combatte" · Giovanni 1,5 (la notte, San Giovanni della Croce) — scritta e **usata il 2026-12-14**
+- Gv 1,5 verificato sul testo liturgico CEI 2008 (Opus Dei, Vangelo Gv 1,1-18). Voce 416 caratteri con tag (26,3 s), Reel 35 s, due clip B/N: uomo-pxb160975 (bosco nella nebbia, 1,7x) → uomo-pxb298105 (corsa verso il sole, 1,36x) su «Nessuna notte è più forte di Lui». Velatura 0,5, caption cy 700. File: media/2026-12-14/reel_tenebre_non_hanno_vinto.mp4.
+- **Didascalia IG:** "Il buio è vero. Ma non ha vinto." + "Invialo a chi stanotte non riesce a dormire" + 5 hashtag fissi.
+- Scartate stasera per verifica impossibile del CEI 2008: Michea 7,8 («Se sono caduto, mi rialzerò; se siedo nelle tenebre, il Signore sarà la mia luce» – ottima per la serie "Alzati", riprovare con una fonte CEI 2008) e Salmo 25,4-5.
+
+**Nota del 13/12 sera:** bozze libere: 5 (Is 41,10, lavoro: aspettare gennaio) e 6 (Is 40,31); idee: Mi 7,8 e Is 43,2 (verificare sul CEI 2008). Prossimo giorno REEL: mercoledì 16/12. Clip della divisa libere: 6 (alla prossima scesa sotto 6, chiedere clip nuove).
