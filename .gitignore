@@ -4,3 +4,6 @@
 music/*
 # eccezione: solo i brani propri del proprietario (uso libero) possono stare nel repo pubblico
 !music/proprio-*.mp3
+# dal 14/12/2026: anche i brani CC0 / pubblico dominio (prefisso cc0-) e il file delle licenze (ISTRUZIONI, "Scelta della musica")
+!music/cc0-*.mp3
+!music/LICENZE_CC0.md

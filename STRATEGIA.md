@@ -360,3 +360,11 @@ Obiettivo: non appesantire il profilo. Su Instagram ogni giorno solo:
 - **Avvento:** la settimana 2 (6/12) è saltata per il blocco delle attività. Il 13/12 (Gaudete, giorno REEL) esce la guida "settimana 3 di 4: la gioia" come Reel slideshow. 8/12 Immacolata = carosello CUORE "frase-consolazione".
 - **Esperimento 12/12:** carosello CUORE "bilancio dell'anno con Dio" (tendenza di dicembre adattata).
 - **Frase-consolazione:** la foto con frase del proprietario del 30/11 (19.192 visualizzazioni, 174 salvataggi, 69 follower) conferma il format del 25/11. Resta almeno 1 a settimana nei giorni CAROSELLO.
+
+## 16. Decisioni del report del 14/12/2026
+- **Facebook alle 07:00 (15-18/12)**, sempre come post video. Il tipo "post" il 7-10/12 ha portato la copertura a 137-220 (contro 8-10 dei Reel), ma dall'11/12 la pagina intera è tornata a 0-9, anche i post del proprietario. Se alle 07:00 torna sopra 100 si tiene; altrimenti resta il problema di pagina (controllo del proprietario in Meta Business Suite).
+- **TikTok 08:30 per FORTE e CUORE, alternati.** Il CUORE del 12/12 (bilancio dell'anno, Mt 17,12) ha fatto 7.150 visualizzazioni e 87 condivisioni, oltre il doppio della mediana: ripubblicare lo stesso tema con montaggio nuovo tra metà gennaio e inizio febbraio.
+- **Reel FORTE con divisa** resta il format principale su Instagram (media 867 visualizzazioni e 11,7 s contro 556 e 7,4 s dei caroselli animati, 5ª settimana di fila).
+- **Esperimento 16-24/12:** Storie del mattino "Novena · giorno N di 9" (conto alla rovescia adattato dalle tendenze di dicembre).
+- **Ricorrenze:** 20/12 IV domenica di Avvento = guida "settimana 4 di 4" (giorno REEL, Reel slideshow); 21/12 contenuto CUORE "per chi vive un Natale difficile".
+- **Varietà:** basta un solo brano per tutti i Reel FORTE (proprio-musica usato 4 volte su 4): alternarlo con i brani CC0 epici. Layout "alto" troppo usato (12 su 43): più "sinistra" e "grande".
