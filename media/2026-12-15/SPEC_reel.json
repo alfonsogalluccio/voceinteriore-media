@@ -1,0 +1,76 @@
+{
+ "date": "2026-12-15",
+ "seed": 1515,
+ "reel": {
+  "dur": 28,
+  "music": "cc0-dwlawrence-light.mp3",
+  "music_start": 60,
+  "music_vol_with_voice": 0.2,
+  "voice": "voce (ElevenLabs flow idOB0QemnTKKi3NvDqOc, non pubblicata)",
+  "voice_delay": 0.6,
+  "snap_beats": false,
+  "bg": {
+   "clip": "clips/persona-cammina-riva.mp4",
+   "darken": 0.45,
+   "slow": 1.6,
+   "pingpong": true
+  },
+  "cuts": [
+   2.5,
+   6.4,
+   11.5,
+   14.4,
+   16.8,
+   19.2,
+   23.3
+  ],
+  "scenes": [
+   {
+    "style": "hook",
+    "text": "Quanti «no»\nhai detto?",
+    "small": "Matteo 21,29",
+    "instant": true,
+    "cy": 470,
+    "instant_n": 10
+   },
+   {
+    "style": "hook",
+    "text": "A Dio,\na chi ti voleva bene…\na te stesso.",
+    "cy": 470
+   },
+   {
+    "style": "verse",
+    "kicker": "Il Vangelo di oggi",
+    "text": "Un padre chiede\nal figlio di andare\na lavorare\nnella vigna.",
+    "cy": 470
+   },
+   {
+    "style": "verse",
+    "text": "Lui risponde:\n«Non ne ho voglia».",
+    "cy": 470
+   },
+   {
+    "style": "verse",
+    "text": "«Ma poi si pentì\ne vi andò.»",
+    "sub": "Matteo 21,29",
+    "cy": 470
+   },
+   {
+    "style": "hook",
+    "text": "Il tuo primo no\nnon è\nl'ultima parola.",
+    "cy": 470
+   },
+   {
+    "style": "hook",
+    "text": "Dio non guarda\ncome hai cominciato.\nGuarda il passo\nche fai adesso.",
+    "cy": 470
+   },
+   {
+    "style": "hook",
+    "text": "E quel passo…\npuoi farlo oggi.",
+    "small": "Invialo a chi si sente in ritardo con Dio",
+    "cy": 470
+   }
+  ]
+ }
+}

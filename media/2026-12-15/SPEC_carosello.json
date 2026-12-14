@@ -1,0 +1,8 @@
+{"date":"2026-12-15","seed":1215,
+ "stories":[
+  {"kicker":"Per chi pensa di aver detto troppi no","text":"Il tuo primo «no»\nnon è\nl'ultima parola.","note":"Scorri","bg":{"clip":"clips/uomo-sedia-colline.mp4","frame_t":5.0,"darken":0.5},"layout":"grande","font":"serif"},
+  {"kicker":"Il Vangelo di oggi","text":"Il padre gli chiede\ndi andare nella vigna.\nLui risponde:\n«Non ne ho voglia».\nMa poi si pentì\ne vi andò.","sub":"Matteo 21,29","bg":{"concept":"acquerello","variant":2},"layout":"sinistra","font":"serif_i"},
+  {"kicker":"Forse anche tu","text":"Hai detto no\na una telefonata,\na una chiesa,\na chi ti chiedeva\nun po' di tempo.","note":"La porta non è chiusa.","bg":{"clip":"clips/treno-porta-aperta.mp4","frame_t":6.0,"darken":0.55},"layout":"sinistra","font":"serif"},
+  {"text":"Gesù non chiede\nchi ha risposto meglio.\nChiede\nchi è andato.","bg":{"concept":"colore","variant":0},"layout":"centro","font":"serif_i"},
+  {"kicker":"Per te, oggi","text":"Non conta\ncome hai cominciato.\nConta il passo\nche fai adesso.","note":"Salvalo per il giorno in cui ti sentirai in ritardo","bg":{"clip":"clips/raggi-sole-bosco.mp4","frame_t":5.0,"darken":0.5},"layout":"alto","font":"serif"}
+ ]}

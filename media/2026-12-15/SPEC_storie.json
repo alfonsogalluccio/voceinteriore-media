@@ -1,0 +1,5 @@
+{"date":"2026-12-15","seed":1315,
+ "stories":[
+  {"text":"Buongiorno.\nOggi puoi\ncambiare\nla tua risposta.","note":"Matteo 21,29","bg":{"concept":"mare","variant":1},"layout":"grande","font":"serif_i"},
+  {"kicker":"Prima di dormire","text":"A che cosa\nhai detto no\nche domani vorresti\ntrasformare in sì?","note":"Rispondi con una parola","bg":{"concept":"citta","variant":1},"layout":"sinistra","font":"sans"}
+ ]}
