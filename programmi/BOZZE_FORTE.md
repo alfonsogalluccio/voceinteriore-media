@@ -139,3 +139,9 @@ Tre Reel pronti da produrre nei prossimi giorni, uno al giorno, al posto di un R
 - Scartate stasera per verifica impossibile del CEI 2008: Michea 7,8 («Se sono caduto, mi rialzerò; se siedo nelle tenebre, il Signore sarà la mia luce» – ottima per la serie "Alzati", riprovare con una fonte CEI 2008) e Salmo 25,4-5.
 
 **Nota del 13/12 sera:** bozze libere: 5 (Is 41,10, lavoro: aspettare gennaio) e 6 (Is 40,31); idee: Mi 7,8 e Is 43,2 (verificare sul CEI 2008). Prossimo giorno REEL: mercoledì 16/12. Clip della divisa libere: 6 (alla prossima scesa sotto 6, chiedere clip nuove).
+
+## 12. "Verità che fa bene" · Luca 7,20 (il dubbio di Giovanni Battista) — scritta e **usata il 2026-12-16**
+- Vangelo del giorno, parole di Lc 7,20 controllate su Opus Dei. Voce 438 caratteri con tag (27,1 s + pause), Reel 35 s, quattro clip B/N: uomo-pxb210786 → uomo-prega-chiesa-luce (0,75-2,8 s) → uomo-pxb212477 → uomo-terrazza-mare-nuvole su «Non hai perso la fede». Velatura 0,38, caption cy 1380. File: media/2026-12-16/reel_dubbio_giovanni.mp4.
+- **Didascalia IG:** "Non hai perso la fede. Hai fatto la domanda alla persona giusta." + "Invialo a chi oggi si vergogna dei suoi dubbi" + 5 hashtag fissi.
+
+**Nota del 15/12 sera:** 17/12 giorno FOTO (sez. 17), prossimo giorno REEL venerdì 18/12. Bozze libere: 5 (Is 41,10, aspettare gennaio) e 6 (Is 40,31); idee: Mi 7,8 e Is 43,2 (verificare sul CEI 2008). Clip della divisa libere: uomo-pxb212476 e, dal 17/12, altre 7 (quelle del 26/11).
