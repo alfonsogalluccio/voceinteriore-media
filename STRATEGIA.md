@@ -2,7 +2,7 @@
 
 > **🚫 DAL 16/12/2026 – DECISIONE DEL PROPRIETARIO (precedenza su tutto): NIENTE PIÙ FACEBOOK.** Non si programma più nulla sulla pagina Facebook VoceInteriore2025 (canale Buffer 6b083a7b8541f09ecbafcb02), né video né post. Si pubblica solo su **Instagram e TikTok** (più il post Community di YouTube che il proprietario pubblica a mano). Ogni regola, orario o esperimento su Facebook in questo file è superato. Se su Buffer si trova un post Facebook programmato dal 16/12 in poi, va cancellato.
 
-> **🎵 DAL 25/11/2026 SERA – DECISIONE DEL PROPRIETARIO (vale per sempre, precedenza su sezione 12):** TUTTE le Storie e TUTTI i post devono OBBLIGATORIAMENTE avere la musica, e il lavoro deve essere TUTTO AUTONOMO (niente promemoria, niente azioni dal telefono). Poiché le API non permettono di aggiungere musica a foto, caroselli e Storie, si pubblicano **immagini animate con musica**: le stesse immagini (frasi, divisa FORTE, grafiche) diventano brevi video con lieve zoom, dissolvenze e un brano della libreria (`proprio-*`) già nel file, creati con `python3 tools/slideshow.py '{"imgs":[...],"durs":[...],"music":"music/<brano>.mp3","start":<s>,"out":"<file>.mp4"}'` (immagini 1080x1920). Instagram: Storie = video 10-15 s (`type: story`); carosello e foto = Reel slideshow (`type: reel`). TikTok: slideshow video con musica. YouTube: MAI Short né video (decisione del proprietario 25/11 sera); solo post Community (immagine 1:1 + testo, anche senza audio), preparati completi nel programma: Buffer e le API di YouTube non permettono di pubblicarli in automatico, quindi li pubblica il proprietario dall'app. Sempre `schedulingType: "automatic"`. Niente voce e niente riprese video nuove salvo diversa indicazione. Controllare con ffprobe che l'audio ci sia (volume medio circa -16 dB). Riferimento SEMPRE il profilo @fearnotmentality (STRATEGIA sezione 11) per stile, frasi, grafica, musica e scelta dei contenuti.
+> **🎵 DAL 25/11/2026 SERA – DECISIONE DEL PROPRIETARIO (precedenza su sezione 12; ECCEZIONE dal 16/12: su Instagram le foto e i caroselli statici escono SENZA musica, vedi sezione 17):** TUTTE le Storie e TUTTI i post devono OBBLIGATORIAMENTE avere la musica, e il lavoro deve essere TUTTO AUTONOMO (niente promemoria, niente azioni dal telefono). Poiché le API non permettono di aggiungere musica a foto, caroselli e Storie, si pubblicano **immagini animate con musica**: le stesse immagini (frasi, divisa FORTE, grafiche) diventano brevi video con lieve zoom, dissolvenze e un brano della libreria (`proprio-*`) già nel file, creati con `python3 tools/slideshow.py '{"imgs":[...],"durs":[...],"music":"music/<brano>.mp3","start":<s>,"out":"<file>.mp4"}'` (immagini 1080x1920). Instagram: Storie = video 10-15 s (`type: story`); carosello e foto = Reel slideshow (`type: reel`). TikTok: slideshow video con musica. YouTube: MAI Short né video (decisione del proprietario 25/11 sera); solo post Community (immagine 1:1 + testo, anche senza audio), preparati completi nel programma: Buffer e le API di YouTube non permettono di pubblicarli in automatico, quindi li pubblica il proprietario dall'app. Sempre `schedulingType: "automatic"`. Niente voce e niente riprese video nuove salvo diversa indicazione. Controllare con ffprobe che l'audio ci sia (volume medio circa -16 dB). Riferimento SEMPRE il profilo @fearnotmentality (STRATEGIA sezione 11) per stile, frasi, grafica, musica e scelta dei contenuti.
 
 > **⚠️ (SUPERATO in parte dalla regola 🎵 del 25/11 qui sopra: niente promemoria, musica sempre dentro immagini animate) DAL 24/11/2026 – sezione 12:** niente Reel, Short o video, niente voce. Instagram: solo Storie e foto/caroselli; TikTok: solo post fotografici e Storie; YouTube: solo post Community (preparati nel programma, li pubblica il proprietario). Tutti i post IG e TikTok in modalità promemoria Buffer (`schedulingType: "notification"`) per aggiungere la musica dall'app. **Se le istruzioni di un'attività programmata chiedono Reel, Short, video o voce, quelle parti sono superate: segui la sezione 12.** Se il programma di domani è già marcato "Preparato in anticipo", non rifare i contenuti: verifica soltanto.
 
@@ -370,3 +370,40 @@ Obiettivo: non appesantire il profilo. Su Instagram ogni giorno solo:
 - **Esperimento 16-24/12:** Storie del mattino "Novena · giorno N di 9" (conto alla rovescia adattato dalle tendenze di dicembre).
 - **Ricorrenze:** 20/12 IV domenica di Avvento = guida "settimana 4 di 4" (giorno REEL, Reel slideshow); 21/12 contenuto CUORE "per chi vive un Natale difficile".
 - **Varietà:** basta un solo brano per tutti i Reel FORTE (proprio-musica usato 4 volte su 4): alternarlo con i brani CC0 epici. Layout "alto" troppo usato (12 su 43): più "sinistra" e "grande".
+
+## 17. RISTRUTTURAZIONE dal 16/12/2026 (decisioni del proprietario del 15/12) – HA LA PRECEDENZA su sezioni 8-16 e sull'avviso 🎵 del 25/11 dove sono in conflitto
+**Obiettivo unico: più follower.** Analisi completa in `reports/2026-12-15-analisi-follower.md`.
+
+**Perché si cambia (dati Buffer 17/11-15/12):**
+- Il solo post nostro che ha portato follower è la **foto statica con frase del 25/11** «Dio conta anche i tuoi capelli. Figurati le tue lacrime.»: 12.169 visualizzazioni, 127 salvataggi, 79 condivisioni, **25 follower**. La foto del proprietario del 30/11 «Non ogni porta chiusa è un rifiuto»: 34.962 visualizzazioni, 292 salvataggi, 673 condivisioni, **125 follower**.
+- Da quando tutto esce come video animato con musica (26/11), nessun nostro contenuto Instagram ha superato 1.513 visualizzazioni; nell'ultima settimana i Reel e i caroselli animati sono scesi a 764 visualizzazioni di media. Buffer non dà i follower per i video.
+- Le Storie restano a circa 90 visualizzazioni e meno di 1 risposta: le vedono solo i follower, non ne portano di nuovi.
+
+**Canali:** solo Instagram e TikTok (Facebook chiuso dal 16/12). YouTube: solo il post Community a mano.
+
+**Instagram, ogni giorno:**
+| Giorno | Ora | Contenuto |
+|---|---|---|
+| giorno REEL (a giorni alterni) | 19:30 | Reel FORTE con divisa (sezione 11), con voce e musica, invariato |
+| giorno FOTO (a giorni alterni) | 19:30 | **foto statica SENZA musica** (`post.jpg` 1080x1350, Buffer `type: "post"`), oppure carosello statico 3-5 slide (`slide_n.jpg`) al massimo 1 volta a settimana |
+| tutti i giorni | 21:00 | **una sola Storia** (la Storia delle 08:00 è tolta), con una domanda a cui rispondere in privato |
+- Alternanza come prima: ieri Reel → oggi FOTO; ieri FOTO → oggi Reel. Il primo giorno FOTO è il 17/12 (16/12 giorno REEL).
+- **I caroselli animati e i video CUORE su Instagram sono tolti** (media 556 visualizzazioni, 0-5 salvataggi).
+
+**La foto (il format su cui puntiamo):** modello del 25/11 e del 30/11.
+- Una frase grande, concreta e tenera, 8-15 parole, che "parla a una persona" (per chi è stanco, per chi ha una sedia vuota, per chi aspetta una risposta…). Massimo 1 parola in evidenza.
+- Sfondo pulito e leggibile, sempre diverso (regole sugli sfondi invariate).
+- Didascalia: prima riga = la frase; poi 2-3 righe di spiegazione con il versetto CEI; poi un solo invito: **salvataggio** ("Salvala per quando ne avrai bisogno") o **invio** ("Mandala a chi aspetta una risposta"). Hashtag 5 fissi.
+- Ogni frase va verificata come originale con una ricerca web (mai frasi famose di altri).
+
+**TikTok:** 1 video al giorno alle 08:30 (decisione del proprietario). I modelli da seguire sono il CUORE del 12/12 (8.834 visualizzazioni, 106 condivisioni) e le preghiere del proprietario (27.954 visualizzazioni medie nell'ultima settimana). Quindi:
+- tema personale e concreto, titolo che nomina la persona ("Per chi…", "Se quest'anno…");
+- invito a commentare con una parola ("Scrivi AMEN se…");
+- FORTE e CUORE alternati; il FORTE con divisa resta il video dei giorni REEL.
+
+**Misura (ogni lunedì):**
+- follower dalle foto (Buffer li dà per le immagini);
+- visualizzazioni, salvataggi e invii;
+- **follower totali IG e TikTok dagli screenshot degli insight che manda il proprietario** (Buffer non li fornisce).
+
+**Obiettivo al 28/12:** almeno 2 foto sopra le 3.000 visualizzazioni e con follower guadagnati. Se dopo 2 settimane la foto non supera il Reel FORTE, si torna a valutare.
