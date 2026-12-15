@@ -428,4 +428,4 @@ Obiettivo: non appesantire il profilo. Su Instagram ogni giorno solo:
   - Evidenziato e righe intorno sono SOLO testo biblico vero, CEI 2008, verificato parola per parola.
   - Mai mettere parole nostre presentandole come Bibbia. Il post di riferimento lo fa (la frase evidenziata non è in Ger 29,11) e un commento lo ha subito segnalato ("Eso no dice en Jeremías 29:11").
   - Le parole nostre stanno solo nella didascalia.
-- Si usa nei giorni FOTO, a rotazione con la foto-frase. Uno dei primi giorni FOTO (dal 17/12) è questo format.
+- È uno spunto, non un obbligo (proprietario, 15/12): si usa nei giorni FOTO solo quando il tema e il versetto si prestano, a rotazione con la foto-frase, e si giudica dai risultati. Gli screenshot che il proprietario manda di post con molti mi piace e visualizzazioni vanno in `riferimenti/`: si valutano con il filtro "funziona per noi?" e si adattano, non si copiano.
