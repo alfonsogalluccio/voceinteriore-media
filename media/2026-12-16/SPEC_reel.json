@@ -1,0 +1,91 @@
+{
+ "date": "2026-12-16",
+ "reel": {
+  "dur": 35,
+  "music": "cc0-ondrosik-breakthrough.mp3",
+  "music_start": 60,
+  "music_vol_with_voice": 0.24,
+  "voice": "voce16.mp3 (ElevenLabs, pause aggiunte, non pubblicata)",
+  "voice_delay": 0.6,
+  "snap_beats": false,
+  "particles": false,
+  "seed": 1216,
+  "bg": {
+   "clip": "uomo-pxb210786 (1,65x, 0-7,5 s e 10,8-15,9 s) + uomo-prega-chiesa-luce (0,75-2,8 s, 1,75x, 7,5-10,8 s) + uomo-pxb212477 (1x, 15,9-24,2 s) + uomo-terrazza-mare-nuvole (3,8-13 s, 1,25x), montate in un file temporaneo",
+   "grade": "bn",
+   "darken": 0.38
+  },
+  "cuts": [
+   2.8,
+   4.5,
+   7.5,
+   10.8,
+   13.1,
+   15.9,
+   17.7,
+   19.45,
+   21.1,
+   24.2,
+   25.7,
+   29.25
+  ],
+  "scenes": [
+   {
+    "style": "hook",
+    "font": "impact",
+    "text": "*LUCA 7,20*",
+    "instant": true,
+    "cy": 760
+   },
+   {
+    "style": "caption",
+    "text": "«Sei tu colui\nche deve venire"
+   },
+   {
+    "style": "caption",
+    "text": "o dobbiamo aspettare\nun altro?»"
+   },
+   {
+    "style": "caption",
+    "text": "Lo chiede Giovanni Battista.\nDal carcere."
+   },
+   {
+    "style": "caption",
+    "text": "L'uomo che lo aveva\nindicato a tutti…"
+   },
+   {
+    "style": "caption",
+    "text": "ora ha un dubbio."
+   },
+   {
+    "style": "caption",
+    "text": "E Gesù non lo rimprovera."
+   },
+   {
+    "style": "caption",
+    "text": "Gli manda una risposta."
+   },
+   {
+    "style": "caption",
+    "text": "Se anche tu hai chiesto:"
+   },
+   {
+    "style": "caption",
+    "text": "«Dio, ci sei davvero?»"
+   },
+   {
+    "style": "caption",
+    "text": "Non hai perso la fede."
+   },
+   {
+    "style": "caption",
+    "text": "Hai fatto la domanda\nalla persona giusta."
+   },
+   {
+    "style": "caption",
+    "text": "Alzati.\nDio non ha finito con te.",
+    "size": 72
+   }
+  ]
+ }
+}
