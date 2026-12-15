@@ -413,3 +413,19 @@ Obiettivo: non appesantire il profilo. Su Instagram ogni giorno solo:
 - Poi si **adatta in italiano**: stesso tipo di format, stessa struttura e stesso tema che funziona, ma frasi e grafica nostre. Mai tradurre parola per parola il testo di un altro creator né rifare la sua grafica. I versetti biblici (CEI) si possono citare sempre.
 - Motivo: Instagram dal 30/4/2026 non raccomanda più i contenuti ripubblicati o quasi uguali a quelli di altri (vedi TENDENZE.md, Social Media Today), e un testo tradotto alla lettera resta di chi l'ha scritto.
 - Instagram e TikTok non sono leggibili direttamente da qui. Si usano articoli, risultati di ricerca e i post che il proprietario manda come screenshot (salvati in `riferimenti/` con una riga di analisi in TENDENZE.md).
+
+**Format "PAGINA EVIDENZIATA" (dal riferimento del proprietario del 15/12, @elhakabod, 18.800 mi piace in 6 giorni):**
+- È una foto ravvicinata di una pagina di Bibbia, con il riferimento in maiuscolo spaziato e la frase chiave evidenziata a pennarello (arancio o giallo). Le righe intorno sono tagliate ai bordi, come in una foto vera.
+- Didascalia lunga e calda, in questo ordine:
+  1. la riflessione ispirata al versetto;
+  2. il contesto (a chi fu scritto e in che momento);
+  3. "Forse oggi stai…";
+  4. una frase da ricordare;
+  5. la chiusura di speranza.
+  Hashtag 5 fissi.
+- Si crea con `python3 tools/pagina_bibbia.py '{"ref":"GEREMIA 29,11","prima":"…","evidenzia":"…","dopo":"…","out":"post.jpg","seed":N,"colore":"arancio"}'`. Il risultato è un'immagine statica 1080x1350, `type: "post"`, senza musica. Va messo abbastanza testo in "prima" e "dopo" (2-4 righe ciascuno), così la pagina è piena.
+- **Regola ferma:**
+  - Evidenziato e righe intorno sono SOLO testo biblico vero, CEI 2008, verificato parola per parola.
+  - Mai mettere parole nostre presentandole come Bibbia. Il post di riferimento lo fa (la frase evidenziata non è in Ger 29,11) e un commento lo ha subito segnalato ("Eso no dice en Jeremías 29:11").
+  - Le parole nostre stanno solo nella didascalia.
+- Si usa nei giorni FOTO, a rotazione con la foto-frase. Uno dei primi giorni FOTO (dal 17/12) è questo format.
