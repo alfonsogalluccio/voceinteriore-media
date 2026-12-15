@@ -4,19 +4,8 @@
  "stories": [
   {
    "kicker": "Novena di Natale · 1 di 9",
-   "text": "Oggi porta a Gesù\nla domanda\nche ti fa paura.",
-   "sub": "Luca 7,20",
-   "bg": {
-    "concept": "candela",
-    "variant": 2
-   },
-   "layout": "alto",
-   "font": "serif_i"
-  },
-  {
-   "kicker": "Prima di dormire",
    "text": "Qual è la domanda\nche non hai mai osato\nfare a Dio?",
-   "note": "Rispondi con una frase",
+   "note": "Rispondi qui, in privato",
    "bg": {
     "concept": "stelle",
     "variant": 0

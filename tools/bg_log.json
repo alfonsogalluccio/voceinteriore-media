@@ -2214,21 +2214,6 @@
   "item": "community"
  },
  {
-  "soggetto": "candela accesa",
-  "ambientazione": "interno buio",
-  "palette": "ambra scura",
-  "luce": "fiamma calda puntiforme",
-  "prospettiva": "frontale ravvicinata",
-  "composizione": "destra",
-  "tono": "dark",
-  "concept": "candela",
-  "variant": 2,
-  "layout": "alto",
-  "font": "serif_i",
-  "date": "2026-12-16",
-  "item": "story_1"
- },
- {
   "soggetto": "cielo stellato e via lattea",
   "ambientazione": "collina di notte",
   "palette": "blu notte",
@@ -2241,7 +2226,7 @@
   "layout": "sinistra",
   "font": "sans",
   "date": "2026-12-16",
-  "item": "story_2"
+  "item": "story"
  },
  {
   "soggetto": "uomo di spalle con lo zaino che entra in un bosco e si allontana",
