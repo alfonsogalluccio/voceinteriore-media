@@ -407,3 +407,9 @@ Obiettivo: non appesantire il profilo. Su Instagram ogni giorno solo:
 - **follower totali IG e TikTok dagli screenshot degli insight che manda il proprietario** (Buffer non li fornisce).
 
 **Obiettivo al 28/12:** almeno 2 foto sopra le 3.000 visualizzazioni e con follower guadagnati. Se dopo 2 settimane la foto non supera il Reel FORTE, si torna a valutare.
+
+**Ricerca prima di ogni foto o carosello (richiesta del proprietario, 15/12):**
+- Prima di scrivere, cerca 3-5 post o caroselli di fede che stanno andando bene, anche in **inglese e spagnolo** (lì ci sono molti contenuti di qualità), oltre che in italiano. Per ognuno annota in TENDENZE.md: fonte, format, numero di slide, tipo di frase o hook, struttura (problema → versetto → consolazione…) e numeri, se visibili.
+- Poi si **adatta in italiano**: stesso tipo di format, stessa struttura e stesso tema che funziona, ma frasi e grafica nostre. Mai tradurre parola per parola il testo di un altro creator né rifare la sua grafica. I versetti biblici (CEI) si possono citare sempre.
+- Motivo: Instagram dal 30/4/2026 non raccomanda più i contenuti ripubblicati o quasi uguali a quelli di altri (vedi TENDENZE.md, Social Media Today), e un testo tradotto alla lettera resta di chi l'ha scritto.
+- Instagram e TikTok non sono leggibili direttamente da qui. Si usano articoli, risultati di ricerca e i post che il proprietario manda come screenshot (salvati in `riferimenti/` con una riga di analisi in TENDENZE.md).
