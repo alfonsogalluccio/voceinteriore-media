@@ -145,3 +145,5 @@ Tre Reel pronti da produrre nei prossimi giorni, uno al giorno, al posto di un R
 - **Didascalia IG:** "Non hai perso la fede. Hai fatto la domanda alla persona giusta." + "Invialo a chi oggi si vergogna dei suoi dubbi" + 5 hashtag fissi.
 
 **Nota del 15/12 sera:** 17/12 giorno FOTO (sez. 17), prossimo giorno REEL venerdì 18/12. Bozze libere: 5 (Is 41,10, aspettare gennaio) e 6 (Is 40,31); idee: Mi 7,8 e Is 43,2 (verificare sul CEI 2008). Clip della divisa libere: uomo-pxb212476 e, dal 17/12, altre 7 (quelle del 26/11).
+
+**Nota del 16/12 sera:** 17/12 giorno FOTO (famiglia, Mt 1,16), nessuna bozza usata. Prossimo giorno REEL: venerdì 18/12. Bozze libere: 5 (Is 41,10, aspettare gennaio) e 6 (Is 40,31); idee: Mi 7,8 e Is 43,2. Per verificarle ora c'è una fonte CEI 2008 leggibile: scrutatio.it (vedi TENDENZE 16/12). Clip della divisa libere dal 17/12: 8.
