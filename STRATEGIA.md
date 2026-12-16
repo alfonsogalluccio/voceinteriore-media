@@ -1,5 +1,7 @@
 # Strategia VoceInteriore2025
 
+> **🌅 DAL 17/12/2026 – DECISIONE DEL PROPRIETARIO (precedenza su tutto): NESSUN NOSTRO VIDEO AL MATTINO,** né su TikTok né su Instagram. Alle 04:30 esce il suo video del buongiorno e va lasciato solo. TikTok: **20:30**, non più 08:30. Se un'attività programmata o una sezione più vecchia dice 08:30 per TikTok o 08:00 per la Storia, è superata. Dettagli in sezione 17.
+
 > **🚫 DAL 16/12/2026 – DECISIONE DEL PROPRIETARIO (precedenza su tutto): NIENTE PIÙ FACEBOOK.** Non si programma più nulla sulla pagina Facebook VoceInteriore2025 (canale Buffer 6b083a7b8541f09ecbafcb02), né video né post. Si pubblica solo su **Instagram e TikTok** (più il post Community di YouTube che il proprietario pubblica a mano). Ogni regola, orario o esperimento su Facebook in questo file è superato. Se su Buffer si trova un post Facebook programmato dal 16/12 in poi, va cancellato.
 
 > **🎵 DAL 25/11/2026 SERA – DECISIONE DEL PROPRIETARIO (precedenza su sezione 12; ECCEZIONE dal 16/12: su Instagram le foto e i caroselli statici escono SENZA musica, vedi sezione 17):** TUTTE le Storie e TUTTI i post devono OBBLIGATORIAMENTE avere la musica, e il lavoro deve essere TUTTO AUTONOMO (niente promemoria, niente azioni dal telefono). Poiché le API non permettono di aggiungere musica a foto, caroselli e Storie, si pubblicano **immagini animate con musica**: le stesse immagini (frasi, divisa FORTE, grafiche) diventano brevi video con lieve zoom, dissolvenze e un brano della libreria (`proprio-*`) già nel file, creati con `python3 tools/slideshow.py '{"imgs":[...],"durs":[...],"music":"music/<brano>.mp3","start":<s>,"out":"<file>.mp4"}'` (immagini 1080x1920). Instagram: Storie = video 10-15 s (`type: story`); carosello e foto = Reel slideshow (`type: reel`). TikTok: slideshow video con musica. YouTube: MAI Short né video (decisione del proprietario 25/11 sera); solo post Community (immagine 1:1 + testo, anche senza audio), preparati completi nel programma: Buffer e le API di YouTube non permettono di pubblicarli in automatico, quindi li pubblica il proprietario dall'app. Sempre `schedulingType: "automatic"`. Niente voce e niente riprese video nuove salvo diversa indicazione. Controllare con ffprobe che l'audio ci sia (volume medio circa -16 dB). Riferimento SEMPRE il profilo @fearnotmentality (STRATEGIA sezione 11) per stile, frasi, grafica, musica e scelta dei contenuti.
@@ -396,10 +398,16 @@ Obiettivo: non appesantire il profilo. Su Instagram ogni giorno solo:
 - Didascalia: prima riga = la frase; poi 2-3 righe di spiegazione con il versetto CEI; poi un solo invito: **salvataggio** ("Salvala per quando ne avrai bisogno") o **invio** ("Mandala a chi aspetta una risposta"). Hashtag 5 fissi.
 - Ogni frase va verificata come originale con una ricerca web (mai frasi famose di altri).
 
-**TikTok:** 1 video al giorno alle 08:30 (decisione del proprietario). I modelli da seguire sono il CUORE del 12/12 (8.834 visualizzazioni, 106 condivisioni) e le preghiere del proprietario (27.954 visualizzazioni medie nell'ultima settimana). Quindi:
+**TikTok:** 1 video al giorno alle **20:30** (decisione del proprietario del 16/12, vedi "NIENTE VIDEO AL MATTINO" qui sotto; sostituisce le 08:30). I modelli da seguire sono il CUORE del 12/12 (8.834 visualizzazioni, 106 condivisioni) e le preghiere del proprietario (27.954 visualizzazioni medie nell'ultima settimana). Quindi:
 - tema personale e concreto, titolo che nomina la persona ("Per chi…", "Se quest'anno…");
 - invito a commentare con una parola ("Scrivi AMEN se…");
 - FORTE e CUORE alternati; il FORTE con divisa resta il video dei giorni REEL.
+
+**NIENTE VIDEO AL MATTINO (decisione del proprietario, 16/12/2026) – HA LA PRECEDENZA su ogni altra indicazione di orario, comprese le sezioni 12-16 e le "08:30" scritte nelle attività programmate:**
+- Il proprietario pubblica ogni mattina verso le 04:30 il suo video del buongiorno (la preghiera) su tutti i social. Un nostro video poco dopo gli toglie spazio: quindi **nessun nostro video al mattino, né su TikTok né su Instagram** (né Reel né Storie).
+- Orari: TikTok **20:30**; Instagram feed 19:30; Storia 21:00. Il post Community YouTube delle 09:00 resta: è un'immagine e lo pubblica lui a mano.
+- Le 20:30 sono una scelta nostra (il proprietario ha chiesto solo "non al mattino"): è l'orario serale per cui abbiamo già dati. FORTE alle 20:30: media 1.689 visualizzazioni, contro 4.036 alle 08:30 (report 7/12). È normale aspettarsi numeri più bassi sui nostri video: la priorità è la preghiera. Non riproporre il mattino solo per questo.
+- Da controllare ogni lunedì: visualizzazioni medie su TikTok della preghiera del proprietario prima e dopo il 17/12, e dei nostri video alle 20:30.
 
 **Misura (ogni lunedì):**
 - follower dalle foto (Buffer li dà per le immagini);
