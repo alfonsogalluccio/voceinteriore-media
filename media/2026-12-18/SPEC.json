@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-18",
+ "seed": 1218,
+ "stories": [
+  {
+   "kicker": "Novena di Natale · 3 di 9",
+   "text": "Qual è il passo\nche continui\na rimandare?",
+   "note": "Rispondi qui, in privato",
+   "bg": {
+    "clip": "clips/uomo-pxb245583.mp4",
+    "frame_t": 3.0,
+    "darken": 0.4
+   },
+   "layout": "alto",
+   "font": "serif"
+  }
+ ],
+ "reel": {
+  "dur": 36.5,
+  "music": "cc0-ondrosik-calm-before-the-storm.mp3",
+  "music_start": 28,
+  "music_vol_with_voice": 0.24,
+  "voice": "voce18 (ElevenLabs, pause aggiunte, non pubblicata)",
+  "voice_delay": 0.6,
+  "snap_beats": false,
+  "particles": false,
+  "seed": 1218,
+  "bg": {
+   "clip": "persona-strada-notte (1,2x, 0-15,3 s) + uomo-solo-campo-temporale (6,8-13,3 s, 1,14x, 15,3-22,5 s) + uomo-cammina-verso-sole (1x, da 22,5 s), montate in un file temporaneo",
+   "grade": "bn",
+   "darken": 0.36
+  },
+  "cuts": [
+   3.0,
+   5.75,
+   10.0,
+   12.25,
+   15.3,
+   17.2,
+   18.4,
+   19.5,
+   22.5,
+   24.95,
+   27.5,
+   31.25,
+   32.3
+  ],
+  "scenes": [
+   {
+    "style": "hook",
+    "font": "impact",
+    "text": "*MATTEO 1,20*",
+    "instant": true,
+    "cy": 520
+   },
+   {
+    "style": "caption",
+    "text": "«Giuseppe,\nfiglio di Davide,",
+    "cy": 520
+   },
+   {
+    "style": "caption",
+    "text": "non temere di prendere\ncon te Maria, tua sposa.»",
+    "cy": 520
+   },
+   {
+    "style": "caption",
+    "text": "Giuseppe aveva\ni suoi progetti.",
+    "cy": 520
+   },
+   {
+    "style": "caption",
+    "text": "E in una notte\ndeve cambiarli tutti.",
+    "cy": 520
+   },
+   {
+    "style": "caption",
+    "text": "Nel Vangelo\nnon dice una parola.",
+    "cy": 520
+   },
+   {
+    "style": "caption",
+    "text": "Non una.",
+    "cy": 520
+   },
+   {
+    "style": "caption",
+    "text": "Si sveglia…",
+    "cy": 520
+   },
+   {
+    "style": "caption",
+    "text": "e fa quello che Dio\ngli ha chiesto.",
+    "cy": 520
+   },
+   {
+    "style": "caption",
+    "text": "Se quest’anno i tuoi piani\nsono saltati…",
+    "cy": 520
+   },
+   {
+    "style": "caption",
+    "text": "non vuol dire\nche Dio ti ha lasciato.",
+    "cy": 520
+   },
+   {
+    "style": "caption",
+    "text": "Forse ti sta chiedendo\nun passo che\nnon avevi previsto.",
+    "cy": 520
+   },
+   {
+    "style": "caption",
+    "text": "Non temere.",
+    "cy": 520
+   },
+   {
+    "style": "caption",
+    "text": "Alzati.\nDio non ha finito con te.",
+    "cy": 520,
+    "size": 72
+   }
+  ]
+ }
+}

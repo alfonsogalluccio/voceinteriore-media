@@ -2374,5 +2374,72 @@
   "date": "2026-12-17",
   "item": "community",
   "font": "serif"
+ },
+ {
+  "soggetto": "persona che cammina sola di notte",
+  "ambientazione": "strada con lampioni",
+  "palette": "bianco e nero",
+  "luce": "lampioni",
+  "tono": "dark",
+  "concept": "clip:persona-strada-notte (B/N)",
+  "prospettiva": "video reale",
+  "composizione": "video reale",
+  "date": "2026-12-18",
+  "item": "reel",
+  "layout": "video"
+ },
+ {
+  "soggetto": "persona di spalle in un campo sotto il temporale",
+  "ambientazione": "campagna con cielo cupo",
+  "palette": "bianco e nero",
+  "luce": "nuvole scure",
+  "tono": "dark",
+  "concept": "clip:uomo-solo-campo-temporale (B/N)",
+  "prospettiva": "video reale",
+  "composizione": "video reale",
+  "date": "2026-12-18",
+  "item": "reel",
+  "layout": "video"
+ },
+ {
+  "soggetto": "uomo che cammina su un sentiero verso il sole che tramonta tra le nuvole",
+  "ambientazione": "sentiero in collina",
+  "palette": "bianco e nero",
+  "luce": "sole basso controluce",
+  "tono": "light",
+  "concept": "clip:uomo-cammina-verso-sole (B/N)",
+  "prospettiva": "video reale",
+  "composizione": "video reale",
+  "date": "2026-12-18",
+  "item": "reel",
+  "layout": "video"
+ },
+ {
+  "soggetto": "persona piccola che cammina su un sentiero tra muretti a secco, ripresa dal drone",
+  "ambientazione": "campagna mediterranea",
+  "palette": "ocra, rosso terra e verde",
+  "luce": "sole pieno",
+  "tono": "light",
+  "concept": "clip:uomo-pxb245583",
+  "prospettiva": "video reale",
+  "composizione": "video reale",
+  "date": "2026-12-18",
+  "item": "story",
+  "layout": "alto",
+  "font": "serif"
+ },
+ {
+  "soggetto": "finestra aperta sulla campagna al tramonto",
+  "ambientazione": "casa di campagna",
+  "palette": "verde, azzurro e oro",
+  "luce": "sole che tramonta",
+  "tono": "light",
+  "concept": "clip:finestra-campagna-sole",
+  "prospettiva": "video reale",
+  "composizione": "video reale",
+  "date": "2026-12-18",
+  "item": "community",
+  "layout": "centro",
+  "font": "serif_i"
  }
 ]
