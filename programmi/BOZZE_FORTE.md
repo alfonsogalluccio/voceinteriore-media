@@ -147,3 +147,9 @@ Tre Reel pronti da produrre nei prossimi giorni, uno al giorno, al posto di un R
 **Nota del 15/12 sera:** 17/12 giorno FOTO (sez. 17), prossimo giorno REEL venerdì 18/12. Bozze libere: 5 (Is 41,10, aspettare gennaio) e 6 (Is 40,31); idee: Mi 7,8 e Is 43,2 (verificare sul CEI 2008). Clip della divisa libere: uomo-pxb212476 e, dal 17/12, altre 7 (quelle del 26/11).
 
 **Nota del 16/12 sera:** 17/12 giorno FOTO (famiglia, Mt 1,16), nessuna bozza usata. Prossimo giorno REEL: venerdì 18/12. Bozze libere: 5 (Is 41,10, aspettare gennaio) e 6 (Is 40,31); idee: Mi 7,8 e Is 43,2. Per verificarle ora c'è una fonte CEI 2008 leggibile: scrutatio.it (vedi TENDENZE 16/12). Clip della divisa libere dal 17/12: 8.
+
+## 13. Serie "Alzati" – Parte 4 · Matteo 1,20 (Giuseppe, i piani cambiati in una notte) — scritta e **usata il 2026-12-18**
+- Vangelo del giorno, Mt 1,20 controllato su Opus Dei e Avvenire. Voce 499 caratteri con tag (31,3 s + 2,9 s di pause), Reel 36,5 s, tre clip B/N: persona-strada-notte (1,2x) → uomo-solo-campo-temporale (6,8-13,3 s) → uomo-cammina-verso-sole su «Se quest'anno i tuoi piani sono saltati». Velatura 0,36, caption cy 520. File: media/2026-12-18/reel_giuseppe_non_temere.mp4.
+- **Didascalia IG:** "Non ha detto una parola. Ha fatto il passo." + "Invialo a chi quest'anno ha visto saltare i suoi piani" + 5 hashtag fissi.
+
+**Nota del 17/12 sera:** 19/12 giorno FOTO; domenica 20/12 giorno REEL = guida Avvento "settimana 4 di 4"; 21/12 contenuto CUORE "per chi vive un Natale difficile" (giorno FOTO). Bozze libere: 5 (Is 41,10, aspettare gennaio) e 6 (Is 40,31); idee: Mi 7,8 e Is 43,2 (verificare sul CEI 2008). Clip della divisa libere dal 19/12: 6 (uomo-collina-tramonto-silhouette, uomo-molo-faro-nebbia, uomo-pxb282995, uomo-pxb99730 – soggetto tagliato al bordo destro –, uomo-pxb212476, uomo-vetta-braccia-alba); uomo-cappuccio-lago-nuvole ha un difetto sulla spalla. Dal 21/12 torna libera anche uomo-pontile-alba.
