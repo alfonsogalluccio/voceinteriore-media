@@ -1,0 +1,109 @@
+{
+ "date": "2026-12-19",
+ "seed": 1219,
+ "post": {
+  "text": "Hai smesso di chiederlo.\nLui non ha smesso\ndi *ascoltarti*.",
+  "bg": {
+   "clip": "clips/panchina-luna-tramonto.mp4",
+   "frame_t": 5.0
+  },
+  "layout": "alto",
+  "font": "serif_i",
+  "size": 100
+ },
+ "stories": [
+  {
+   "kicker": "Novena di Natale · 4 di 9",
+   "text": "Che cosa chiedi a Dio\nda così tanto tempo\nche hai smesso di dirlo?",
+   "note": "Rispondi qui, in privato",
+   "bg": {
+    "concept": "lago",
+    "variant": 2
+   },
+   "layout": "basso",
+   "font": "sans"
+  }
+ ],
+ "reel": {
+  "dur": 33.6,
+  "music": "cc0-artflower-lonely-journey.mp3",
+  "music_start": 68,
+  "music_vol_with_voice": 0.24,
+  "voice": "voce19 (ElevenLabs, non pubblicata)",
+  "voice_delay": 0.6,
+  "snap_beats": false,
+  "particles": false,
+  "seed": 1219,
+  "bg": {
+   "clip": "uomo-pensieroso-buio (0-9,6 s) + lanterna-finestra-neve (9,6-14,8 s) + cupola-chiesa-affreschi (14,8-22,6 s) + sole-nuvole-montagne (da 22,6 s), montate in un file temporaneo",
+   "darken": 0.46
+  },
+  "cuts": [
+   3.6,
+   6.6,
+   9.6,
+   12.2,
+   14.8,
+   19.3,
+   22.6,
+   25.7,
+   28.6
+  ],
+  "scenes": [
+   {
+    "style": "hook",
+    "text": "Se preghi da anni\nper la stessa cosa…\nascolta.",
+    "instant": true,
+    "cy": 1250,
+    "size": 92,
+    "instant_n": 12
+   },
+   {
+    "style": "body",
+    "text": "Zaccaria era anziano.",
+    "cy": 1250
+   },
+   {
+    "style": "body",
+    "text": "Per tanti anni aveva\nchiesto a Dio un figlio.",
+    "cy": 1250
+   },
+   {
+    "style": "body",
+    "text": "Forse aveva smesso\ndi sperarci.",
+    "cy": 1250
+   },
+   {
+    "style": "body",
+    "text": "Poi, un giorno,\nnel tempio…",
+    "cy": 1250
+   },
+   {
+    "style": "verse",
+    "text": "«Non temere, Zaccaria,\nla tua preghiera\nè stata *esaudita*.»",
+    "sub": "Luca 1,13",
+    "cy": 1180
+   },
+   {
+    "style": "body",
+    "text": "La tua preghiera.\nQuella di tutti\nquegli anni.",
+    "cy": 1250
+   },
+   {
+    "style": "body",
+    "text": "Dio non dimentica\nuna sola parola\nche gli hai detto.",
+    "cy": 1250
+   },
+   {
+    "style": "body",
+    "text": "Nemmeno quella\nche non hai più il coraggio\ndi ripetere.",
+    "cy": 1250
+   },
+   {
+    "style": "cta",
+    "text": "Scrivi *AMEN*\nse anche tu\naspetti da tanto.",
+    "cy": 1200
+   }
+  ]
+ }
+}
