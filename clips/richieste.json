@@ -1,6 +1,3 @@
 {
- "richieste": [
-  {"cerca": "man walking alone winter road back view", "quanti": 4, "prefisso": "uomo", "tag": ["man", "walking", "alone", "winter"]},
-  {"cerca": "man silhouette window rain night", "quanti": 3, "prefisso": "uomo", "tag": ["man", "silhouette", "window"]}
- ]
+ "richieste": []
 }

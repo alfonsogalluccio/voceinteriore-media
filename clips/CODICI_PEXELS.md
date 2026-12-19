@@ -305,6 +305,13 @@ Aggiornato al 23/11/2026 – 286 video. Prima di caricare un video, cerca qui il
 | pxb210786 | uomo-pxb210786 | uomo di spalle con lo zaino che entra in un bosco e si allontana |
 | pxb298105 | uomo-pxb298105 | silhouette di una persona che corre nella nebbia verso il sole, sotto i rami |
 | pxb160975 | uomo-pxb160975 | uomo di spalle con giacca scura che cammina in un bosco di pini nella nebbia |
+| pxb212474 | uomo-pxb212474 | (da verificare)  |
+| pxb149591 | uomo-pxb149591 | (da verificare)  |
+| pxb188778 | uomo-pxb188778 | (da verificare)  |
+| pxb160973 | uomo-pxb160973 | (da verificare)  |
+| pxb161060 | uomo-pxb161060 | (da verificare)  |
+| pxb215407 | uomo-pxb215407 | (da verificare)  |
+| pxb16224 | uomo-pxb16224 | (da verificare)  |
 
 ## Scartati (non rimandarli)
 - pxb231147 (10/12/2026): ragazza in costume da bagno · pxb125431 (10/12/2026): volto riconoscibile in primo piano, portatile
