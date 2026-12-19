@@ -153,3 +153,10 @@ Tre Reel pronti da produrre nei prossimi giorni, uno al giorno, al posto di un R
 - **Didascalia IG:** "Non ha detto una parola. Ha fatto il passo." + "Invialo a chi quest'anno ha visto saltare i suoi piani" + 5 hashtag fissi.
 
 **Nota del 17/12 sera:** 19/12 giorno FOTO; domenica 20/12 giorno REEL = guida Avvento "settimana 4 di 4"; 21/12 contenuto CUORE "per chi vive un Natale difficile" (giorno FOTO). Bozze libere: 5 (Is 41,10, aspettare gennaio) e 6 (Is 40,31); idee: Mi 7,8 e Is 43,2 (verificare sul CEI 2008). Clip della divisa libere dal 19/12: 6 (uomo-collina-tramonto-silhouette, uomo-molo-faro-nebbia, uomo-pxb282995, uomo-pxb99730 – soggetto tagliato al bordo destro –, uomo-pxb212476, uomo-vetta-braccia-alba); uomo-cappuccio-lago-nuvole ha un difetto sulla spalla. Dal 21/12 torna libera anche uomo-pontile-alba.
+
+## 14. "Verità che fa bene" · Luca 1,37 (per chi si è sentito dire "non c'è niente da fare") — scritta e **usata il 2026-12-20**
+- **Riferimento a schermo:** *LUCA 1,37* (verificato su Opus Dei e Avvenire, testo della liturgia italiana: «nulla è impossibile a Dio»).
+- **Voce (469 caratteri con tag):** [slowly] [reverently] Nulla è impossibile a Dio. [pause] L'angelo lo dice a una ragazza di Nazaret… davanti a una cosa che nessuno avrebbe creduto. [intense] Forse anche a te, quest'anno, hanno detto: non c'è niente da fare. Da un medico. Da un avvocato. Da chi ti ha chiuso la porta. [pause] [confident] Ma non sono loro ad avere l'ultima parola. L'ultima parola è di Dio. [warmly] E Lui non ha ancora finito di parlare. [pause] Alzati. Dio non ha finito con te.
+- **Clip:** uomo-molo-faro-nebbia → uomo-pxb212476 (solo 0-4,5 s: dopo gira la testa) → uomo-pxb99730 → uomo-vetta-braccia-alba.
+
+**Nota del 19/12 sera:** 21/12 giorno FOTO (CUORE "per chi vive un Natale difficile"). Bozze libere: 5 (Is 41,10, aspettare gennaio) e 6 (Is 40,31); idee: Mi 7,8 e Is 43,2. Clip della divisa libere dal 21/12: 3 (+ uomo-pontile-alba dal 21/12) → richieste 7 clip nuove il 19/12.
