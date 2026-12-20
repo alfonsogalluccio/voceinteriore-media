@@ -1,0 +1,118 @@
+{
+ "date": "2026-12-21",
+ "seed": 1221,
+ "post": {
+  "text": "Se questo Natale fa male:\nda domani la luce\nricomincia a *crescere*.\nPiano. Ma cresce.",
+  "bg": {
+   "clip": "clips/viale-alberi-nebbia-alba.mp4",
+   "frame_t": 4.0
+  },
+  "layout": "basso",
+  "font": "serif",
+  "size": 88
+ },
+ "stories": [
+  {
+   "kicker": "Novena di Natale · 6 di 9",
+   "text": "Stanotte è la notte\npiù lunga dell'anno.\nPer chi accendi\nuna luce?",
+   "note": "Scrivimi il suo nome, in privato",
+   "bg": {
+    "clip": "clips/baita-via-lattea.mp4",
+    "frame_t": 3.0,
+    "darken": 0.3
+   },
+   "layout": "alto",
+   "font": "serif"
+  }
+ ],
+ "community": {
+  "text": "«Ci visiterà\nun sole che sorge\ndall'*alto*.»",
+  "sub": "Luca 1,78",
+  "bg": {
+   "clip": "clips/finestra-tende-candela.mp4",
+   "frame_t": 3.0,
+   "darken": 0.42
+  },
+  "layout": "centro",
+  "font": "serif_i",
+  "size": 84,
+  "nota": "post 1080x1350 ritagliato 1:1 (y 110-1190)"
+ },
+ "reel": {
+  "dur": 35.0,
+  "music": "cc0-dwlawrence-light.mp3",
+  "music_start": 20,
+  "music_vol_with_voice": 0.24,
+  "voice": "voce21 (ElevenLabs, non pubblicata)",
+  "voice_delay": 0.6,
+  "snap_beats": false,
+  "particles": false,
+  "seed": 1223,
+  "bg": {
+   "clip": "uomo-pxb16224 (0-7,9 s) + uomo-finestra-casa-pensieri (1-3,8 s) + donna-accanto-letto-ospedale (2-6,4 s) + candele-votive-chiesa (0-8,8 s) + colosseo-alba-drone (0,4-11,5 s), montate in un file temporaneo",
+   "darken": 0.44
+  },
+  "cuts": [
+   4.9,
+   7.9,
+   10.7,
+   15.1,
+   21.3,
+   23.9,
+   26.8,
+   31.5
+  ],
+  "scenes": [
+   {
+    "style": "hook",
+    "text": "Se quest'anno il Natale\nti fa paura…\nascolta.",
+    "instant": true,
+    "cy": 650,
+    "size": 90,
+    "instant_n": 12
+   },
+   {
+    "style": "body",
+    "text": "Stasera è la notte\npiù lunga dell'anno.",
+    "cy": 650
+   },
+   {
+    "style": "body",
+    "text": "Forse a tavola\nci sarà una sedia vuota.",
+    "cy": 650
+   },
+   {
+    "style": "body",
+    "text": "Forse il lavoro non c'è più…\no sei in un letto d'ospedale.",
+    "cy": 1350
+   },
+   {
+    "style": "verse",
+    "text": "«Ci visiterà un sole\nche sorge dall'alto,\nper risplendere su quelli\nche stanno nelle *tenebre*.»",
+    "sub": "Luca 1,78-79",
+    "cy": 600
+   },
+   {
+    "style": "body",
+    "text": "Gesù non è venuto\nper chi ha già la luce.",
+    "cy": 700
+   },
+   {
+    "style": "body",
+    "text": "È venuto per chi\nsta nel buio.\nPer *te*.",
+    "cy": 1000
+   },
+   {
+    "style": "body",
+    "text": "Da domani la luce\ntorna a crescere.\nPiano… ma cresce.",
+    "cy": 1000
+   },
+   {
+    "style": "cta",
+    "text": "Scrivi *LUCE*\ne il nome di chi\naffidi a Dio stanotte.",
+    "cy": 1000
+   }
+  ]
+ },
+ "story_music": "cc0-ondrosik-falling-stars (da 40 s), +1,2 dB"
+}

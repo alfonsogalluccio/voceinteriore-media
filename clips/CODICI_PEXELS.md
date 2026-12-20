@@ -305,15 +305,15 @@ Aggiornato al 23/11/2026 – 286 video. Prima di caricare un video, cerca qui il
 | pxb210786 | uomo-pxb210786 | uomo di spalle con lo zaino che entra in un bosco e si allontana |
 | pxb298105 | uomo-pxb298105 | silhouette di una persona che corre nella nebbia verso il sole, sotto i rami |
 | pxb160975 | uomo-pxb160975 | uomo di spalle con giacca scura che cammina in un bosco di pini nella nebbia |
-| pxb212474 | uomo-pxb212474 | (da verificare)  |
-| pxb149591 | uomo-pxb149591 | (da verificare)  |
-| pxb188778 | uomo-pxb188778 | (da verificare)  |
-| pxb160973 | uomo-pxb160973 | (da verificare)  |
-| pxb161060 | uomo-pxb161060 | (da verificare)  |
-| pxb215407 | uomo-pxb215407 | (da verificare)  |
-| pxb16224 | uomo-pxb16224 | (da verificare)  |
+| pxb212474 | uomo-pxb212474 | uomo di spalle con giacca scura che scavalca un tronco caduto nel bosco e prosegue |
+| pxb149591 | uomo-pxb149591 | uomo di spalle con lo zaino che si allontana su un sentiero di campagna d'inverno |
+| pxb188778 | uomo-pxb188778 | due donne di spalle che camminano insieme nel bosco sotto la neve |
+| pxb160973 | uomo-pxb160973 | uomo di spalle che si allontana da solo su un sentiero nella nebbia |
+| pxb161060 | uomo-pxb161060 | pioggia fitta di notte su un lago, con un albero sulla riva (nessuna persona visibile) |
+| pxb16224 | uomo-pxb16224 | città di notte vista da una finestra bagnata di pioggia, luci sfocate |
 
 ## Scartati (non rimandarli)
+- pxb215407: illustrazione in stile anime (non è una ripresa vera, fuori stile) – scartata il 20/12/2026
 - pxb231147 (10/12/2026): ragazza in costume da bagno · pxb125431 (10/12/2026): volto riconoscibile in primo piano, portatile
 - pxb248090 (6/12/2026): immagine generata con IA, insegne di negozi
 Pixabay: pxb118768 (cascata, nessuna persona) · pxb33014 (porto dal drone) · 
