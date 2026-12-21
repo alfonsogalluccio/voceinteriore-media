@@ -89,7 +89,7 @@ Tre Reel pronti da produrre nei prossimi giorni, uno al giorno, al posto di un R
 
 **Nota del 29/11 sera:** prossimo giorno REEL su Instagram: mercoledì 2/12. Opzioni: (a) Reel Pietro già pronto (media/2026-11-30/reel_pietro.mp4, mai uscito su IG) senza consumare voce; (b) bozza 5 (Is 41,10, lavoro), da verificare sul testo CEI 2008. Bozze libere: 5 (Is 41,10) e 6 (Is 40,31, scritta stasera); entrambe da verificare sul CEI 2008.
 
-## 6. "Verità che fa bene" · Isaia 40,31 (per chi è stanco) — bozza scritta il 29/11/2026
+## 6. "Verità che fa bene" · Isaia 40,31 (per chi è stanco) — bozza scritta il 29/11/2026 — **usata il 2026-12-22**
 - **Clip:** `uomo-albero-tramonto-campo` oppure `uomo-terrazza-mare-nuvole` (darken 0,3; verificare che non si veda il volto).
 - **Testo CEI:** «quanti sperano nel Signore riacquistano forza, mettono ali come aquile, corrono senza affannarsi, camminano senza stancarsi» (Is 40,31). **Da verificare parola per parola sul CEI 2008 prima di produrre.**
 - **Voce (bozza, circa 430 caratteri con tag):**
@@ -160,3 +160,5 @@ Tre Reel pronti da produrre nei prossimi giorni, uno al giorno, al posto di un R
 - **Clip:** uomo-molo-faro-nebbia → uomo-pxb212476 (solo 0-4,5 s: dopo gira la testa) → uomo-pxb99730 → uomo-vetta-braccia-alba.
 
 **Nota del 19/12 sera:** 21/12 giorno FOTO (CUORE "per chi vive un Natale difficile"). Bozze libere: 5 (Is 41,10, aspettare gennaio) e 6 (Is 40,31); idee: Mi 7,8 e Is 43,2. Clip della divisa libere dal 21/12: 3 (+ uomo-pontile-alba dal 21/12) → richieste 7 clip nuove il 19/12.
+
+**Nota del 21/12 sera:** bozza 6 usata il 22/12 con apertura "Mancano tre giorni a Natale. E tu ci arrivi stanco." (esperimento "finestra con la data"); Is 40,31 letto su vatican.va (Bibbia CEI dell'archivio, non dichiarata 2008). Voce 521 caratteri con tag, Reel 38 s, clip uomo-pxb160973 → uomo-pxb149591 → uomo-pxb212474 → uomo-pontile-alba. Prossimo giorno REEL: giovedì 24/12 (vigilia). Bozze libere: 5 (Is 41,10, aspettare gennaio); idee Mi 7,8 («Se sono caduto, mi rialzerò; se siedo nelle tenebre, il Signore è la mia luce», da verificare CEI) e Is 43,2. Clip della divisa libere dal 23/12: uomo-collina-tramonto-silhouette, uomo-pxb282995, uomo-albero-tramonto-campo (dal 23/12), uomo-casa-diroccata-albero (dal 24/12); uomo-cappuccio-lago-nuvole ha un difetto sulla spalla.
