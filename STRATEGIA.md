@@ -437,3 +437,12 @@ Obiettivo: non appesantire il profilo. Su Instagram ogni giorno solo:
   - Mai mettere parole nostre presentandole come Bibbia. Il post di riferimento lo fa (la frase evidenziata non è in Ger 29,11) e un commento lo ha subito segnalato ("Eso no dice en Jeremías 29:11").
   - Le parole nostre stanno solo nella didascalia.
 - È uno spunto, non un obbligo (proprietario, 15/12): si usa nei giorni FOTO solo quando il tema e il versetto si prestano, a rotazione con la foto-frase, e si giudica dai risultati. Gli screenshot che il proprietario manda di post con molti mi piace e visualizzazioni vanno in `riferimenti/`: si valutano con il filtro "funziona per noi?" e si adattano, non si copiano.
+
+## 18. Decisioni del report del 21/12/2026 (valgono insieme alla sezione 17)
+- **TikTok alle 20:30 confermato:** il 17-20/12 media 3.673 visualizzazioni, contro una mediana di 1.343 alle 08:30 nella settimana prima. Titolo "Per chi…" e chiusura **"Scrivi AMEN se anche tu…"** sempre: il 19/12 ha fatto 217 commenti.
+- **Foto, ultima prova (22-28/12):** le foto del 17 e 19/12 erano legate al Vangelo del giorno e hanno fatto 219 e 397 visualizzazioni, con 0 follower. Dal 23/12 la frase deve stare in piedi da sola, universale e tenera, rivolta a una persona precisa (modello 25/11 e 30/11). Il Vangelo va solo in didascalia, con invito all'invio. Layout diverso da "alto". **Se al 28/12 nessuna foto supera le 3.000 visualizzazioni**, il report propone di cambiare l'alternanza in 4 Reel FORTE e 3 foto a settimana.
+- **Ricorrenze:** Novena 7-9 il 22-24/12; Natale 25/12 (giorno FOTO, Lc 2,10, da verificare CEI); Santo Stefano 26/12; Santa Famiglia 27/12; Santi Innocenti 28/12. Tema guida: il Natale per chi lo vive con fatica.
+- **Esperimento "finestra con la data"** (Volume, 21x): 22/12 hook TikTok "Mancano 3 giorni a Natale. Se…"; 27/12 CUORE "Gli ultimi giorni del 2026: cosa lasci a Dio prima che finisca l'anno?". Il bilancio Mt 17,12 resta da ripubblicare a gennaio.
+- **Storie:** la Novena chiude il 24/12. Ha fatto in media 59 visualizzazioni, contro 83-140 della settimana prima, quindi dal 25/12 si propone una Storia breve con sondaggio o domanda.
+- **Layout:** "alto" usato 4 volte in 5 giorni (17-21/12). Va alternato con sinistra, grande e basso.
+- **Clip:** restano 6 libere per la divisa e ogni FORTE ne usa 3-4. Il 26/12 l'attività serale fa una nuova richiesta automatica a Pixabay (massimo 8 video, ricerche diverse da quella del 19/12).
