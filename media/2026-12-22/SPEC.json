@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-22",
+ "seed": 1222,
+ "stories": [
+  {
+   "kicker": "Novena di Natale · 7 di 9",
+   "text": "Mancano 3 giorni.\nChe cosa ti pesa\ndi più, stasera?",
+   "note": "Rispondi qui, in privato",
+   "bg": {
+    "clip": "clips/tazza-fumante-bosco.mp4",
+    "frame_t": 3.0,
+    "darken": 0.42
+   },
+   "layout": "basso",
+   "font": "serif"
+  }
+ ],
+ "reel": {
+  "dur": 38.0,
+  "music": "proprio-the-light-that-remains.mp3",
+  "music_vol_with_voice": 0.24,
+  "voice": "voce22 (ElevenLabs flow oPj0401u8bIucA4FpWfa, pause aggiunte 0,6+0,8+0,7 s, non pubblicata)",
+  "voice_delay": 1.0,
+  "snap_beats": false,
+  "particles": false,
+  "seed": 1222,
+  "bg": {
+   "clip": "uomo-pxb160973 (0-8,6 s) + uomo-pxb149591 (1-10,4 s, 8,6-18 s) + uomo-pxb212474 (0-10 s rallentata 1,19x, 18-29,9 s) + uomo-pontile-alba (2-10,5 s, da 29,9 s), montate in un file temporaneo",
+   "grade": "bn",
+   "darken": 0.5
+  },
+  "cuts": [
+   3.05,
+   5.6,
+   8.6,
+   12.2,
+   15.0,
+   18.0,
+   20.4,
+   24.25,
+   27.3,
+   29.86,
+   33.5
+  ],
+  "scenes": [
+   {
+    "style": "hook",
+    "font": "impact",
+    "text": "MANCANO 3 GIORNI\nA NATALE.",
+    "instant": true,
+    "cy": 560,
+    "instant_n": 10
+   },
+   {
+    "style": "caption",
+    "text": "E tu ci arrivi stanco.",
+    "cy": 560
+   },
+   {
+    "style": "hook",
+    "font": "impact",
+    "text": "*ISAIA 40,31*",
+    "instant": true,
+    "cy": 560
+   },
+   {
+    "style": "caption",
+    "text": "«Quanti sperano nel Signore\nriacquistano forza,",
+    "cy": 400
+   },
+   {
+    "style": "caption",
+    "text": "mettono ali\ncome aquile.»",
+    "cy": 400
+   },
+   {
+    "style": "caption",
+    "text": "Non dice: quelli che\nnon si stancano mai.",
+    "cy": 560
+   },
+   {
+    "style": "caption",
+    "text": "Dice: quelli\nche sperano.",
+    "cy": 560
+   },
+   {
+    "style": "caption",
+    "text": "Forse sei stanco del lavoro…\ndelle notti senza sonno…",
+    "cy": 560
+   },
+   {
+    "style": "caption",
+    "text": "di dover essere forte per tutti,\nanche a tavola.",
+    "cy": 560
+   },
+   {
+    "style": "caption",
+    "text": "La stanchezza non è\nmancanza di fede.",
+    "cy": 560
+   },
+   {
+    "style": "caption",
+    "text": "È il punto esatto dove\nDio ti ridà le forze.",
+    "cy": 560
+   },
+   {
+    "style": "caption",
+    "text": "Alzati.\nDio non ha finito con te.",
+    "cy": 560,
+    "size": 72
+   }
+  ]
+ },
+ "community": {
+  "text": "«Egli dà forza\nallo *stanco*.»",
+  "sub": "Isaia 40,29",
+  "bg": {
+   "clip": "clips/finestra-arco-mare-tramonto.mp4",
+   "frame_t": 3.0,
+   "darken": 0.42
+  },
+  "layout": "centro",
+  "font": "serif",
+  "nota": "post 1080x1350 ritagliato 1:1 (y 135-1215)"
+ }
+}
