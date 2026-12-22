@@ -1,0 +1,123 @@
+{
+ "date": "2026-12-23",
+ "seed": 1223,
+ "post": {
+  "text": "Ti manca qualcuno\nche è ancora vivo?\nAnche questo dolore,\nDio lo *conosce*.",
+  "bg": {
+   "clip": "clips/tenda-finestra-tramonto.mp4",
+   "frame_t": 4.0
+  },
+  "layout": "sinistra",
+  "font": "serif",
+  "size": 88
+ },
+ "stories": [
+  {
+   "kicker": "Novena di Natale · 8 di 9",
+   "text": "Mancano 2 giorni.\nA chi scriveresti\nstasera, se avessi\nil coraggio?",
+   "note": "Dimmelo in privato",
+   "bg": {
+    "clip": "clips/treno-caffe-finestrino.mp4",
+    "frame_t": 2.0,
+    "darken": 0.3
+   },
+   "layout": "centro",
+   "font": "serif_i"
+  }
+ ],
+ "community": {
+  "text": "«Egli convertirà\nil cuore dei padri\nverso i figli\ne il cuore dei figli\nverso i padri.»",
+  "sub": "Malachia 3,24",
+  "bg": {
+   "clip": "clips/colazione-tavola-sole.mp4",
+   "frame_t": 3.0,
+   "darken": 0.55
+  },
+  "layout": "centro",
+  "font": "serif_i",
+  "size": 74,
+  "nota": "card 1080x1080 diretta"
+ },
+ "reel": {
+  "dur": 36.5,
+  "music": "proprio-fill-the-empty.mp3",
+  "music_vol_with_voice": 0.24,
+  "voice": "voce23 (ElevenLabs, non pubblicata)",
+  "voice_delay": 0.6,
+  "snap_beats": false,
+  "particles": false,
+  "bg": {
+   "clip": "cena-natale-famiglia (0-6,6 s) + uomo-appunti-telefono (0,5-8 s) + ragazzo-mani-giunte (0-11,9 s) + papa-abbracciato-figli (0-8,3 s rallentata 1,28x), montate in un file temporaneo",
+   "darken": 0.44
+  },
+  "cuts": [
+   6.6,
+   8.9,
+   11.4,
+   14.1,
+   20.6,
+   23.45,
+   26.0,
+   28.45,
+   32.6
+  ],
+  "scenes": [
+   {
+    "style": "hook",
+    "text": "Mancano 2 giorni a Natale.\nE a quella tavola\nmanca qualcuno\nche è ancora *vivo*.",
+    "instant": true,
+    "instant_n": 16,
+    "cy": 520,
+    "size": 84
+   },
+   {
+    "style": "body",
+    "text": "Forse un figlio\nche non chiama più.",
+    "cy": 480
+   },
+   {
+    "style": "body",
+    "text": "Un fratello,\nper una lite vecchia.",
+    "cy": 480
+   },
+   {
+    "style": "body",
+    "text": "Un padre a cui\nnon parli da anni.",
+    "cy": 480
+   },
+   {
+    "style": "verse",
+    "text": "«Egli convertirà\nil cuore dei padri verso i figli\ne il cuore dei figli\nverso i padri.»",
+    "sub": "Malachia 3,24",
+    "cy": 1250
+   },
+   {
+    "style": "body",
+    "text": "Dio non ti chiede di fingere\nche vada tutto bene.",
+    "cy": 1300
+   },
+   {
+    "style": "body",
+    "text": "Non ti chiede di tornare\ndove ti hanno ferito.",
+    "cy": 1300
+   },
+   {
+    "style": "body",
+    "text": "Ti chiede solo\ndi non chiudere la *porta*.",
+    "cy": 1350
+   },
+   {
+    "style": "body",
+    "text": "Stasera, di' il suo nome\na Dio… e lascialo\nnelle Sue mani.",
+    "cy": 1350
+   },
+   {
+    "style": "cta",
+    "text": "Scrivi *AMEN*\nse anche tu aspetti\nuna telefonata.",
+    "cy": 1300
+   }
+  ],
+  "music_start": 120
+ },
+ "story_music": "cc0-ondrosik-no-words (da 20 s), +4,5 dB"
+}
