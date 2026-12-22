@@ -24,3 +24,24 @@ Per ogni contenuto:
 ## Note
 - Preghiera del mattino: pubblicata personalmente dal proprietario (non inclusa).
 - Caratteri ElevenLabs usati / residuo:
+
+## DAL 28/12/2026 (STRATEGIA sez. 19): il programma contiene solo questa sezione per i contenuti
+
+### 09:00 · Post del giorno (YouTube Community + Instagram + TikTok) – da pubblicare a mano
+- **Tipo:** immagine singola / carosello di N slide
+- **YouTube (1:1, 1080x1080):** <link raw a youtube_community.jpg, oppure youtube_1.jpg … youtube_N.jpg, uno per riga>
+- **Instagram (4:5, 1080x1350):** <link raw, come sopra>
+- **TikTok (9:16, 1080x1920):** <link raw, come sopra>
+- **Anteprima carosello:** <link raw ad anteprima.jpg, solo se carosello>
+- **Testo YouTube:** `<testo esatto>`
+- **Sondaggio YouTube:** opzioni (facoltativo, solo immagine singola)
+- **Didascalia Instagram:**
+```
+<testo esatto con hashtag>
+```
+- **Didascalia TikTok:**
+```
+<testo esatto con hashtag>
+```
+- **Musica consigliata (IG e TikTok, da aggiungere nell'app):** mood e parole da cercare
+- **Stato:** da pubblicare a mano (YouTube: Crea → Post; Instagram e TikTok facoltativi)

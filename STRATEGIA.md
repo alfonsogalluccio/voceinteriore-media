@@ -1,5 +1,7 @@
 # Strategia VoceInteriore2025
 
+> **📌 DAL 28/12/2026 – DECISIONE DEL PROPRIETARIO DEL 22/12 (precedenza su tutto): STOP ALLE PUBBLICAZIONI AUTOMATICHE SU INSTAGRAM E TIKTOK.** Domenica 27/12 è l'ultimo giorno con Reel, foto, caroselli e Storie programmati su Buffer. Dal 28/12 non si programma più nulla su Buffer: ogni giorno si prepara solo il **POST DEL GIORNO** (immagine singola o carosello) che il proprietario pubblica a mano su YouTube Community e, se vuole, anche su Instagram e TikTok, con i file già nelle dimensioni giuste per ciascuno. Dettagli in sezione 19. Ogni regola su Reel, Storie, voce, orari IG/TikTok e alternanza FOTO/REEL è superata dal 28/12.
+
 > **🌅 DAL 17/12/2026 – DECISIONE DEL PROPRIETARIO (precedenza su tutto): NESSUN NOSTRO VIDEO AL MATTINO,** né su TikTok né su Instagram. Alle 04:30 esce il suo video del buongiorno e va lasciato solo. TikTok: **20:30**, non più 08:30. Se un'attività programmata o una sezione più vecchia dice 08:30 per TikTok o 08:00 per la Storia, è superata. Dettagli in sezione 17.
 
 > **🚫 DAL 16/12/2026 – DECISIONE DEL PROPRIETARIO (precedenza su tutto): NIENTE PIÙ FACEBOOK.** Non si programma più nulla sulla pagina Facebook VoceInteriore2025 (canale Buffer 6b083a7b8541f09ecbafcb02), né video né post. Si pubblica solo su **Instagram e TikTok** (più il post Community di YouTube che il proprietario pubblica a mano). Ogni regola, orario o esperimento su Facebook in questo file è superato. Se su Buffer si trova un post Facebook programmato dal 16/12 in poi, va cancellato.
@@ -446,3 +448,17 @@ Obiettivo: non appesantire il profilo. Su Instagram ogni giorno solo:
 - **Storie:** la Novena chiude il 24/12. Ha fatto in media 59 visualizzazioni, contro 83-140 della settimana prima, quindi dal 25/12 si propone una Storia breve con sondaggio o domanda.
 - **Layout:** "alto" usato 4 volte in 5 giorni (17-21/12). Va alternato con sinistra, grande e basso.
 - **Clip:** restano 6 libere per la divisa e ogni FORTE ne usa 3-4. Il 26/12 l'attività serale fa una nuova richiesta automatica a Pixabay (massimo 8 video, ricerche diverse da quella del 19/12).
+
+## 19. Dal 28/12/2026: solo il POST DEL GIORNO, pubblicato a mano (decisione del proprietario del 22/12) – HA LA PRECEDENZA su tutto il resto
+- **Fino a domenica 27/12 compresa:** tutto come prima (sezioni 17-18), Reel, foto e Storie su Buffer.
+- **Dal 28/12:** niente più Buffer, niente Reel, niente Storie, niente voce ElevenLabs. Se su Buffer c'è un post programmato dal 28/12 in poi, va cancellato.
+- **Ogni giorno un solo post**, preparato la sera prima, che il proprietario pubblica a mano alle 09:00 su YouTube (Community) e, se vuole, anche su Instagram e TikTok.
+- **Formato:** immagine singola oppure carosello. Il carosello "a volte", quando il tema si presta (lista, percorso, versetto spiegato in passi): indicativamente 2-3 volte a settimana, massimo 10 slide (limite che va bene su tutte e tre le piattaforme), di solito 5-7.
+- **Dimensioni (stessa grafica, adattata, testo mai tagliato):**
+  - YouTube Community: **1:1, 1080x1080**
+  - Instagram (feed/carosello): **4:5, 1080x1350**
+  - TikTok (foto/carosello): **9:16, 1080x1920**, con il testo lontano dai bordi in basso e a destra (lì TikTok mette didascalia e pulsanti).
+- **Nomi dei file in media/AAAA-MM-GG/:** immagine singola → `youtube_community.jpg`, `instagram_post.jpg`, `tiktok_post.jpg`; carosello → `youtube_1.jpg…youtube_N.jpg`, `instagram_1.jpg…`, `tiktok_1.jpg…`, più `anteprima.jpg` (tutte le slide affiancate).
+- **Testi:** uno per piattaforma: testo breve per YouTube (versetto o frase + domanda; sondaggio 2-4 opzioni facoltativo, solo con immagine singola), didascalia Instagram (gancio, riflessione, invito all'invio, 5 hashtag fissi), didascalia TikTok (titolo "Per chi…", chiusura "Scrivi AMEN se anche tu…", hashtag). Musica consigliata da aggiungere a mano nell'app per IG e TikTok (mood e parole da cercare).
+- **Restano valide:** ricerca prima di scrivere, varietà grafica (bg_log), versetti verificati CEI 2008 parola per parola, CONTENT_LOG, filtro "funziona per noi?", niente copia di altri creator.
+- **Misura:** Buffer non vede i post pubblicati a mano; i risultati arrivano dagli screenshot degli insight che manda il proprietario.
