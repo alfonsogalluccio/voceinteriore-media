@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-24",
+ "seed": 1224,
+ "stories": [
+  {
+   "kicker": "Novena di Natale · 9 di 9",
+   "text": "Stanotte nasce.\nChe cosa vorresti\naffidargli?",
+   "note": "Dimmelo in privato",
+   "bg": {"clip": "clips/luna-prato-notte.mp4", "frame_t": 2.0, "darken": 0.3},
+   "layout": "grande",
+   "font": "serif_i"
+  }
+ ],
+ "reel": {
+  "dur": 35.0,
+  "music": "proprio-musica.mp3",
+  "music_vol_with_voice": 0.24,
+  "voice": "voce24 (ElevenLabs flow bkFuVkeqmtQjbxs1OOyZ, non pubblicata)",
+  "voice_delay": 1.0,
+  "snap_beats": false,
+  "particles": false,
+  "seed": 1224,
+  "bg": {"clip": "uomo-casa-diroccata-albero (0-15 s rallentata 1,53x, 0-22,9 s) + uomo-albero-tramonto-campo (0-9,3 s rallentata 1,35x, da 22,9 s), montate in un file temporaneo", "grade": "bn", "darken": 0.46},
+  "cuts": [2.5, 5.2, 7.7, 9.7, 13.3, 15.7, 18.2, 20.7, 22.8, 25.3, 26.5, 29.4],
+  "scenes": [
+   {"style": "hook", "font": "impact", "text": "STANOTTE\nÈ NATALE.", "instant": true, "instant_n": 10, "cy": 600},
+   {"style": "caption", "text": "E la tua vita\nnon è in ordine.", "cy": 600},
+   {"style": "hook", "font": "impact", "text": "*LUCA 2,7*", "instant": true, "cy": 600},
+   {"style": "caption", "text": "«Lo pose\nin una mangiatoia,", "cy": 600},
+   {"style": "caption", "text": "perché per loro\nnon c'era posto\nnell'alloggio.»", "cy": 600},
+   {"style": "caption", "text": "Dio non ha aspettato\nuna casa pulita.", "cy": 600},
+   {"style": "caption", "text": "Non ha aspettato che fosse\ntutto a posto.", "cy": 600},
+   {"style": "caption", "text": "È nato al freddo…\ntra la paglia…", "cy": 600},
+   {"style": "caption", "text": "dove nessuno\nvoleva stare.", "cy": 600},
+   {"style": "caption", "text": "Se stanotte il tuo cuore\nè un disordine,", "cy": 480},
+   {"style": "caption", "text": "non vergognarti.", "cy": 480},
+   {"style": "caption", "text": "È proprio lì che\nLui vuole nascere.", "cy": 480},
+   {"style": "caption", "text": "Alzati.\nDio non ha finito con te.", "cy": 480, "size": 72}
+  ]
+ }
+}
