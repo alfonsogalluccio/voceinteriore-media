@@ -1,0 +1,114 @@
+{
+ "date": "2026-12-26",
+ "seed": 1226,
+ "stories": [
+  {
+   "kicker": "Santo Stefano",
+   "text": "A chi, oggi,\nvorresti dire:\n«ti perdono»?",
+   "note": "Rispondimi in privato",
+   "bg": {
+    "clip": "clips/mano-fiore-bianco.mp4",
+    "frame_t": 2.0,
+    "darken": 0.45
+   },
+   "layout": "basso",
+   "font": "serif_i"
+  }
+ ],
+ "reel": {
+  "dur": 34.0,
+  "music": "proprio-per-mamma.mp3",
+  "music_vol_with_voice": 0.24,
+  "voice": "voce26 (ElevenLabs flow UZYT4ZixLbKuht8HJwSz, non pubblicata)",
+  "voice_delay": 1.0,
+  "snap_beats": false,
+  "particles": false,
+  "seed": 1226,
+  "bg": {
+   "clip": "uomo-pxb282995 (rallentata 1,36x, 0-19 s) + uomo-collina-tramonto-silhouette (1,05x, da 19 s), montate in un file temporaneo",
+   "grade": "bn",
+   "darken": 0.56
+  },
+  "cuts": [
+   2.9,
+   5.6,
+   7.4,
+   8.9,
+   10.6,
+   14.2,
+   16.9,
+   19.0,
+   21.9,
+   24.9,
+   27.0
+  ],
+  "scenes": [
+   {
+    "style": "hook",
+    "font": "impact",
+    "text": "IL GIORNO DOPO\nNATALE.",
+    "instant": true,
+    "instant_n": 10,
+    "cy": 560
+   },
+   {
+    "style": "caption",
+    "text": "La Chiesa ricorda\nun uomo preso a sassate.",
+    "cy": 560
+   },
+   {
+    "style": "caption",
+    "text": "Si chiamava Stefano.",
+    "cy": 560
+   },
+   {
+    "style": "hook",
+    "font": "impact",
+    "text": "*ATTI 7,60*",
+    "instant": true,
+    "cy": 560
+   },
+   {
+    "style": "caption",
+    "text": "«Piegò le ginocchia\ne gridò a gran voce:",
+    "cy": 560
+   },
+   {
+    "style": "caption",
+    "text": "“Signore, non imputare loro\nquesto peccato”.»",
+    "cy": 560
+   },
+   {
+    "style": "caption",
+    "text": "Forse anche tu, ieri,\na tavola…",
+    "cy": 560
+   },
+   {
+    "style": "caption",
+    "text": "hai ricevuto\nparole come pietre.",
+    "cy": 560
+   },
+   {
+    "style": "caption",
+    "text": "Perdonare non vuol dire\nche non ti ha fatto male.",
+    "cy": 600
+   },
+   {
+    "style": "caption",
+    "text": "Vuol dire che quella pietra…\nnon la porti più tu.",
+    "cy": 600
+   },
+   {
+    "style": "caption",
+    "text": "La metti\nnelle mani di Dio.",
+    "cy": 600
+   },
+   {
+    "style": "caption",
+    "text": "Alzati.\nDio non ha finito con te.",
+    "cy": 600,
+    "size": 72
+   }
+  ]
+ }
+}
