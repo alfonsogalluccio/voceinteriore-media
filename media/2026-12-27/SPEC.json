@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-27",
+ "seed": 1227,
+ "post": {
+  "text": "Non serve\nuna famiglia perfetta\nperché Dio ci entri.\nGli basta una porta *socchiusa*.",
+  "bg": {
+   "clip": "clips/porta-bianca-arco-luce.mp4",
+   "frame_t": 2.0
+  },
+  "layout": "basso",
+  "font": "serif",
+  "size": 74
+ },
+ "stories": [
+  {
+   "kicker": "Prima che finisca l'anno",
+   "text": "Cosa vuoi lasciare\nnelle mani di Dio\nprima del 2027?",
+   "note": "Rispondimi in privato",
+   "bg": {
+    "clip": "clips/impronte-sabbia-riva.mp4",
+    "frame_t": 4.0
+   },
+   "layout": "alto",
+   "font": "serif_i"
+  }
+ ],
+ "reel": {
+  "dur": 39.5,
+  "music": "cc0-amarent-stairwell-harmony.mp3",
+  "music_start": 25.0,
+  "music_vol_with_voice": 0.24,
+  "voice": "(voce ElevenLabs flow SumbbWsrfwxrRY2ByNZw, non nel repo)",
+  "voice_delay": 0.8,
+  "snap_beats": false,
+  "particles": false,
+  "bg": {
+   "clip": "clips/_montaggio27.mp4",
+   "darken": 0.46
+  },
+  "cuts": [
+   4.7,
+   10.65,
+   13.35,
+   23.1,
+   27.2,
+   28.45,
+   29.75,
+   31.3,
+   34.05
+  ],
+  "scenes": [
+   {
+    "style": "hook",
+    "text": "Mancano 5 giorni\nalla fine del *2026*.",
+    "instant": true,
+    "instant_n": 12,
+    "cy": 900,
+    "size": 92
+   },
+   {
+    "style": "body",
+    "text": "Nel Vangelo di oggi\nc'è un uomo anziano,\nSimeone.\nHa aspettato tutta la vita.",
+    "cy": 1350
+   },
+   {
+    "style": "body",
+    "text": "E quando prende\nin braccio Gesù, dice:",
+    "cy": 1350
+   },
+   {
+    "style": "verse",
+    "text": "«Ora puoi lasciare, o Signore,\nche il tuo servo vada in pace,\nsecondo la tua parola,\nperché i miei occhi\nhanno visto la tua salvezza.»",
+    "sub": "Luca 2,29-30",
+    "cy": 1050
+   },
+   {
+    "style": "body",
+    "text": "Anche tu,\nprima che finisca l'anno,\npuoi lasciare qualcosa a Lui.",
+    "cy": 1250
+   },
+   {
+    "style": "body",
+    "text": "Quella paura…",
+    "cy": 1100,
+    "size": 96
+   },
+   {
+    "style": "body",
+    "text": "quella ferita…",
+    "cy": 1100,
+    "size": 96
+   },
+   {
+    "style": "body",
+    "text": "quel rimpianto.",
+    "cy": 1100,
+    "size": 96
+   },
+   {
+    "style": "body",
+    "text": "Non devi portarti *tutto*\nnell'anno nuovo.",
+    "cy": 1250
+   },
+   {
+    "style": "cta",
+    "text": "Scrivi *AMEN*\nse anche tu oggi\nlo lasci nelle sue mani.",
+    "cy": 1300
+   }
+  ]
+ }
+}
