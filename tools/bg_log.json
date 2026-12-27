@@ -1,18 +1,5 @@
 [
  {
-  "soggetto": "mamma che lavora al computer mentre il bimbo dorme",
-  "ambientazione": "camera da letto",
-  "palette": "crema e ambra",
-  "luce": "luce calda",
-  "tono": "dark",
-  "concept": "clip:mamma-lavora-bimbo-dorme",
-  "prospettiva": "video reale",
-  "composizione": "video reale",
-  "layout": "video",
-  "date": "2026-11-23",
-  "item": "reel"
- },
- {
   "soggetto": "tronchi e raggi di luce",
   "ambientazione": "bosco",
   "palette": "autunno",
@@ -2827,5 +2814,19 @@
   "font": "serif_i",
   "date": "2026-12-27",
   "item": "community"
+ },
+ {
+  "soggetto": "mano che accende una candela tra tante candele votive in chiesa",
+  "ambientazione": "cappella con candele",
+  "palette": "oro e nero",
+  "luce": "luce delle candele",
+  "tono": "dark",
+  "concept": "clip:candele-votive-chiesa",
+  "prospettiva": "video reale",
+  "composizione": "video reale",
+  "layout": "alto",
+  "font": "serif",
+  "date": "2026-12-28",
+  "item": "post del giorno (YT 1:1, IG 4:5, TikTok 9:16)"
  }
 ]
