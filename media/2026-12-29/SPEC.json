@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-29",
+ "seed": 1229,
+ "defaults": {
+  "bg": {
+   "concept": "carta",
+   "variant": 1
+  },
+  "layout": "centro",
+  "font": "serif"
+ },
+ "slides": [
+  {
+   "kicker": "Ultimi giorni del 2026",
+   "text": "5 cose\nda *non* portare\nnel 2027",
+   "sub": "Lasciale a Dio · scorri",
+   "bg": {
+    "clip": "clips/clessidra-oro.mp4",
+    "frame_t": 6.0
+   },
+   "layout": "alto",
+   "font": "serif",
+   "scrim": 0.5,
+   "size": 92
+  },
+  {
+   "number": "1 / 5",
+   "text": "*Il rancore.*\nPerdonare non è\ndargli ragione.\nÈ smettere\ndi portarlo tu.",
+   "size": 80,
+   "group": "carta29"
+  },
+  {
+   "number": "2 / 5",
+   "text": "*I peccati già confessati.*\nSe Dio li ha perdonati,\nnon tenerli più addosso.",
+   "size": 80,
+   "group": "carta29"
+  },
+  {
+   "number": "3 / 5",
+   "text": "*Il confronto\ncon gli altri.*\nLa tua strada\nnon è in ritardo.\nÈ la tua.",
+   "size": 80,
+   "group": "carta29"
+  },
+  {
+   "number": "4 / 5",
+   "text": "*La paura del domani.*\nNon sai cosa\nti porterà il 2027.\nMa sai chi\nti aspetta lì.",
+   "size": 80,
+   "group": "carta29"
+  },
+  {
+   "number": "5 / 5",
+   "text": "*Il pensiero di essere solo.*\nNon lo sei stato\nnemmeno quest'anno.",
+   "size": 80,
+   "group": "carta29"
+  },
+  {
+   "kicker": "Isaia 43,18-19",
+   "text": "«Non ricordate più le cose passate, non pensate più alle cose antiche! Ecco, io faccio una cosa *nuova*: proprio ora germoglia, non ve ne accorgete?»",
+   "size": 60,
+   "bg": {
+    "clip": "clips/sentiero-sole-alberi.mp4",
+    "frame_t": 2.0
+   },
+   "layout": "centro",
+   "font": "serif_i",
+   "scrim": 0.55,
+   "sub": "Quale lasci per prima?",
+   "text_tiktok": "«Non ricordate più\nle cose passate,\nnon pensate più\nalle cose antiche!\nEcco, io faccio\nuna cosa *nuova*:\nproprio ora germoglia,\nnon ve ne accorgete?»"
+  }
+ ]
+}
