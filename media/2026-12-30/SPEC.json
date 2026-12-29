@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-30",
+ "seed": 1230,
+ "post_del_giorno": {
+  "kicker": "Il Vangelo di oggi",
+  "text": "Aveva 84 anni.\nAspettava ancora.\nE Dio è *arrivato*.",
+  "sub": "Luca 2,36-38",
+  "bg": {
+   "clip": "clips/lanterna-finestra-neve.mp4",
+   "frame_t": 4.0,
+   "darken": 0.3
+  },
+  "layout": "alto",
+  "font": "sans",
+  "scrim": 0.45
+ },
+ "formati": {
+  "youtube_community.jpg": {
+   "layout": "sinistra",
+   "cy_frac": 0.4,
+   "size": 84
+  },
+  "instagram_post.jpg": {
+   "layout": "sinistra",
+   "cy_frac": 0.36,
+   "size": 88
+  },
+  "tiktok_post.jpg": {
+   "layout": "alto",
+   "cy_frac": 0.235,
+   "size": 124
+  }
+ }
+}

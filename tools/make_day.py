@@ -64,7 +64,7 @@ def card(w, h, it, defaults, seed):
     light = meta.get("tono") == "light"
     fill = INK if light else CREAM; kfill = INK_GOLD if light else GOLD
     if it.get("frame", defaults.get("frame", False)): frame(img, 40 if not tall else 50, fill=(kfill + (110,)))
-    cy = {"centro": 0.47, "alto": 0.33, "basso": 0.66, "sinistra": 0.5, "grande": 0.48}[layout] * h
+    cy = it.get("cy_frac", {"centro": 0.47, "alto": 0.33, "basso": 0.66, "sinistra": 0.5, "grande": 0.48}[layout]) * h
     align = "left" if layout == "sinistra" else "center"; x = int(w * 0.11) if align == "left" else w // 2
     size = it.get("size") or {"grande": 112 if tall else 96}.get(layout, 86 if tall else 72)
     if fname == "sans": size = int(size * 0.72)

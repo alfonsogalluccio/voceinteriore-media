@@ -1,20 +1,5 @@
 [
  {
-  "soggetto": "gocce di pioggia sul vetro",
-  "ambientazione": "dietro una finestra, sera",
-  "palette": "verde acqua",
-  "luce": "bokeh di luci lontane",
-  "prospettiva": "primissimo piano",
-  "composizione": "texture a tutto campo",
-  "tono": "dark",
-  "concept": "pioggia",
-  "variant": 2,
-  "layout": "grande",
-  "font": "sans",
-  "date": "2026-11-24",
-  "item": "story_2"
- },
- {
   "soggetto": "uomo con il cappuccio seduto su un tronco davanti al lago, di spalle, sotto nuvole pesanti",
   "ambientazione": "riva di sassi di un lago tra le montagne",
   "palette": "verde oliva e grigio",
@@ -2826,5 +2811,19 @@
   "font": "serif_i",
   "date": "2026-12-29",
   "item": "carosello slide 7 (YT/IG/TikTok)"
+ },
+ {
+  "soggetto": "lanterna accesa sul davanzale mentre nevica",
+  "ambientazione": "interno di notte",
+  "palette": "ambra e nero",
+  "luce": "lanterna e luci sfocate",
+  "tono": "dark",
+  "concept": "clip:lanterna-finestra-neve",
+  "prospettiva": "video reale",
+  "composizione": "video reale",
+  "layout": "sinistra/alto",
+  "font": "sans",
+  "date": "2026-12-30",
+  "item": "post del giorno (YT 1:1, IG 4:5, TikTok 9:16)"
  }
 ]
