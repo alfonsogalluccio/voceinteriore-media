@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-31",
+ "seed": 1231,
+ "defaults": {"bg": {"concept": "nero", "variant": 1}, "layout": "centro", "font": "serif"},
+ "slides": [
+  {"kicker": "31 dicembre 2026", "text": "Mancano poche ore\nalla fine\ndel *2026*.", "sub": "Prima di mezzanotte, di' a Dio 3 parole", "note": "scorri",
+   "bg": {"clip": "clips/baita-via-lattea.mp4", "frame_t": 5.0, "darken": 0.25}, "layout": "alto", "font": "serif", "scrim": 0.45,
+   "size": {"yt": 84, "ig": 90, "tt": 104}},
+  {"number": "1 / 3", "text": "*Grazie.*\nAnche per i giorni\nche non avresti scelto.\nTi hanno portato fin qui.", "size": {"yt": 66, "ig": 70, "tt": 80}, "group": "nero31"},
+  {"number": "2 / 3", "text": "*Perdonami.*\nDio non ti chiedeva\nun anno perfetto.\nTi chiede solo\ndi tornare da Lui.", "size": {"yt": 66, "ig": 70, "tt": 80}, "group": "nero31"},
+  {"number": "3 / 3", "text": "*Mi fido di te.*\nIl 2027\nnon l'hai ancora visto.\nLui sì.", "size": {"yt": 66, "ig": 70, "tt": 80}, "group": "nero31"},
+  {"kicker": "Salmo 65,12", "text": "«Coroni l'anno\ncon i tuoi *benefici*,\ni tuoi solchi\nstillano abbondanza.»", "sub": "Grazie, Signore, per questo 2026",
+   "bg": {"clip": "clips/nuvole-dorate-cielo.mp4", "frame_t": 3.0, "darken": 0.42}, "layout": "centro", "font": "serif_i", "scrim": 0.55,
+   "size": {"yt": 70, "ig": 74, "tt": 84}},
+  {"kicker": "E adesso tocca a te", "text": "Cosa chiedi a Dio\nper il *2027*?\nScrivilo\nin una parola.", "sub": "Nei commenti",
+   "bg": {"clip": "clips/viale-alberi-nebbia-alba.mp4", "frame_t": 3.0, "darken": 0.4}, "layout": "alto", "font": "sans", "scrim": 0.5,
+   "size": {"yt": 100, "ig": 108, "tt": 128}}
+ ]
+}
