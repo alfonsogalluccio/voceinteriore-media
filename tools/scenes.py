@@ -301,10 +301,10 @@ CONCEPTS = dict(candela=candela, finestra=finestra, montagne=montagne, mare=mare
                 pioggia=pioggia, acquerello=acquerello, carta=carta, colore=colore, lago=lago, grano=grano, croce=croce,
                 sentiero=sentiero, nero=nero, cielo=cielo)
 
-def photo(path, w, h, darken=0.45):
+def photo(path, w, h, darken=0.45, focus_y=0.5):
     """Foto vera dalla cartella backgrounds/: ritaglio a riempimento + velatura per la leggibilità."""
     p = path if os.path.isabs(path) else os.path.join(ROOT, path)
-    im = ImageOps.fit(Image.open(p).convert("RGB"), (w, h), Image.LANCZOS)
+    im = ImageOps.fit(Image.open(p).convert("RGB"), (w, h), Image.LANCZOS, centering=(0.5, focus_y))
     arr = np.array(im, np.float32) * (1 - darken); return _img(arr)
 
 def render(spec, w, h, seed=1):
@@ -322,7 +322,7 @@ def render(spec, w, h, seed=1):
             src = tmp
         else: src = os.path.join(ROOT, c["poster"])
         m["tono"] = "dark"  # sulle foto reali il testo è sempre chiaro con velatura
-        im = photo(src, w, h, spec.get("darken", 0.35))
+        im = photo(src, w, h, spec.get("darken", 0.35), spec.get("focus_y", 0.5))
         if spec.get("grade") == "bn":  # divisa FORTE anche sulle immagini: bianco e nero morbido, contrasto un po' più alto
             a = np.array(im.convert("RGB"), np.float32); g = a @ np.array([0.299, 0.587, 0.114], np.float32)
             a = a * 0.08 + g[..., None] * 0.92; a = (a - a.mean()) * 1.15 + a.mean() - 4

@@ -1,19 +1,5 @@
 [
  {
-  "soggetto": "luna piena tra i rami",
-  "ambientazione": "notte",
-  "palette": "nero e oro",
-  "luce": "luna",
-  "tono": "dark",
-  "concept": "clip:luna-piena-rami",
-  "prospettiva": "video reale",
-  "composizione": "video reale",
-  "layout": "grande",
-  "font": "serif_i",
-  "date": "2026-11-25",
-  "item": "post"
- },
- {
   "soggetto": "donna su un'altalena davanti al lago",
   "ambientazione": "lago al tramonto",
   "palette": "oro e grigio",
@@ -2827,5 +2813,19 @@
   "font": "sans",
   "date": "2026-12-31",
   "item": "carosello slide 6 (YT/IG/TikTok)"
+ },
+ {
+  "soggetto": "persona che si siede sulla spiaggia davanti al sole",
+  "ambientazione": "spiaggia all'alba",
+  "palette": "sabbia e oro tenue",
+  "luce": "sole velato",
+  "tono": "dark",
+  "concept": "clip:persona-sedia-spiaggia-alba",
+  "prospettiva": "video reale",
+  "composizione": "video reale",
+  "layout": "alto",
+  "font": "serif_i",
+  "date": "2027-01-01",
+  "item": "post del giorno (YT 1:1, IG 4:5, TikTok 9:16)"
  }
 ]

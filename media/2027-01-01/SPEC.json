@@ -1,0 +1,49 @@
+{
+ "date": "2027-01-01",
+ "seed": 101,
+ "post_del_giorno": {
+  "kicker": "Per chi inizia il 2027 stanco",
+  "text": "Ti benedica il Signore\ne ti *custodisca*.",
+  "sub": "Numeri 6,24",
+  "bg": {
+   "clip": "clips/persona-sedia-spiaggia-alba.mp4",
+   "frame_t": 3.0,
+   "darken": 0.28
+  },
+  "layout": "alto",
+  "font": "serif_i",
+  "scrim": 0.4
+ },
+ "formati": {
+  "youtube_community.jpg": {
+   "w": 1080,
+   "h": 1080,
+   "cy_frac": 0.36,
+   "size": 76,
+   "bg": {
+    "clip": "clips/persona-sedia-spiaggia-alba.mp4",
+    "frame_t": 3.0,
+    "darken": 0.28,
+    "focus_y": 0.9
+   }
+  },
+  "instagram_post.jpg": {
+   "w": 1080,
+   "h": 1350,
+   "cy_frac": 0.33,
+   "size": 84,
+   "bg": {
+    "clip": "clips/persona-sedia-spiaggia-alba.mp4",
+    "frame_t": 3.0,
+    "darken": 0.28,
+    "focus_y": 0.85
+   }
+  },
+  "tiktok_post.jpg": {
+   "w": 1080,
+   "h": 1920,
+   "cy_frac": 0.25,
+   "size": 104
+  }
+ }
+}
