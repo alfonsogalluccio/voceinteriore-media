@@ -1,0 +1,92 @@
+{
+ "date": "2027-01-02",
+ "seed": 102,
+ "defaults": {
+  "bg": {
+   "concept": "acquerello",
+   "variant": 1
+  },
+  "layout": "centro",
+  "font": "serif"
+ },
+ "slides": [
+  {
+   "kicker": "Vangelo di oggi",
+   "text": "«In mezzo a voi\nsta uno che voi\nnon *conoscete*.»",
+   "sub": "Giovanni 1,26",
+   "note": "scorri",
+   "bg": {
+    "clip": "clips/coppia-strada-citta-notte.mp4",
+    "frame_t": 4.0,
+    "darken": 0.3
+   },
+   "layout": "alto",
+   "font": "serif_i",
+   "scrim": 0.5,
+   "size": {
+    "yt": 80,
+    "ig": 88,
+    "tt": 100
+   }
+  },
+  {
+   "number": "1 / 4",
+   "text": "*«In mezzo a voi»*\nNon sopra di te.\nNon lontano da te.\nDentro i tuoi\ngiorni normali.",
+   "size": {
+    "yt": 64,
+    "ig": 68,
+    "tt": 78
+   },
+   "group": "acq02"
+  },
+  {
+   "number": "2 / 4",
+   "text": "*«sta»*\nNon passa\ne se ne va.\nResta. Anche quando\ntu non lo senti.",
+   "size": {
+    "yt": 64,
+    "ig": 68,
+    "tt": 78
+   },
+   "group": "acq02"
+  },
+  {
+   "number": "3 / 4",
+   "text": "«che voi non *conoscete*»\nNemmeno chi lo aspettava\nlo ha riconosciuto subito.\nSe oggi non lo vedi,\nnon sei sbagliato.",
+   "size": {
+    "yt": 58,
+    "ig": 62,
+    "tt": 72
+   },
+   "group": "acq02"
+  },
+  {
+   "number": "4 / 4",
+   "text": "Giovanni disse:\n*«Io sono voce»*.\nNon la luce:\nuno che ti indica\ndove guardare.",
+   "sub": "Giovanni 1,23",
+   "size": {
+    "yt": 62,
+    "ig": 66,
+    "tt": 76
+   },
+   "group": "acq02"
+  },
+  {
+   "kicker": "Per il 2027, chiedigli solo questo",
+   "text": "Signore,\naprimi gli occhi.\nVoglio *riconoscerti*.",
+   "sub": "Scrivi AMEN se lo chiedi anche tu",
+   "bg": {
+    "clip": "clips/raggi-sole-bosco.mp4",
+    "frame_t": 6.0,
+    "darken": 0.35
+   },
+   "layout": "centro",
+   "font": "serif_i",
+   "scrim": 0.5,
+   "size": {
+    "yt": 80,
+    "ig": 86,
+    "tt": 100
+   }
+  }
+ ]
+}

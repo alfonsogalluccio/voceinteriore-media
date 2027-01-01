@@ -1,47 +1,5 @@
 [
  {
-  "soggetto": "donna su un'altalena davanti al lago",
-  "ambientazione": "lago al tramonto",
-  "palette": "oro e grigio",
-  "luce": "tramonto",
-  "tono": "dark",
-  "concept": "clip:altalena-lago-tramonto",
-  "prospettiva": "video reale",
-  "composizione": "video reale",
-  "layout": "alto",
-  "font": "serif_i",
-  "date": "2026-11-25",
-  "item": "tiktok_1"
- },
- {
-  "soggetto": "forma geometrica",
-  "ambientazione": "",
-  "palette": "colore v2",
-  "luce": "piatta",
-  "tono": "light",
-  "concept": "colore",
-  "prospettiva": "",
-  "composizione": "fascia",
-  "layout": "centro",
-  "font": "serif_i",
-  "date": "2026-11-25",
-  "item": "tiktok_2"
- },
- {
-  "soggetto": "persona che cammina sola di notte",
-  "ambientazione": "strada con lampioni",
-  "palette": "bianco e nero",
-  "luce": "lampioni",
-  "tono": "dark",
-  "concept": "clip:persona-strada-notte (B/N)",
-  "prospettiva": "video reale",
-  "composizione": "video reale",
-  "layout": "basso",
-  "font": "impact",
-  "date": "2026-11-26",
-  "item": "slide_1"
- },
- {
   "soggetto": "fondo nero",
   "ambientazione": "tipografico",
   "palette": "nero caldo",
@@ -2827,5 +2785,48 @@
   "font": "serif_i",
   "date": "2027-01-01",
   "item": "post del giorno (YT 1:1, IG 4:5, TikTok 9:16)"
+ },
+ {
+  "soggetto": "coppia che cammina di notte verso la città",
+  "ambientazione": "città di notte",
+  "palette": "blu notte",
+  "luce": "luci della città",
+  "tono": "dark",
+  "concept": "clip:coppia-strada-citta-notte",
+  "prospettiva": "video reale",
+  "composizione": "video reale",
+  "layout": "alto",
+  "font": "serif_i",
+  "date": "2027-01-02",
+  "item": "carosello slide 1 (YT/IG/TikTok)"
+ },
+ {
+  "soggetto": "macchie di acquerello",
+  "ambientazione": "carta artistica",
+  "palette": "salvia",
+  "luce": "chiara diffusa",
+  "prospettiva": "piatta",
+  "composizione": "macchie libere",
+  "tono": "light",
+  "concept": "acquerello",
+  "variant": 1,
+  "layout": "centro",
+  "font": "serif",
+  "date": "2027-01-02",
+  "item": "carosello slide 2 (YT/IG/TikTok)"
+ },
+ {
+  "soggetto": "raggi di sole nella foresta",
+  "ambientazione": "bosco con nebbia",
+  "palette": "verde",
+  "luce": "raggi tra gli alberi",
+  "tono": "dark",
+  "concept": "clip:raggi-sole-bosco",
+  "prospettiva": "video reale",
+  "composizione": "video reale",
+  "layout": "centro",
+  "font": "serif_i",
+  "date": "2027-01-02",
+  "item": "carosello slide 6 (YT/IG/TikTok)"
  }
 ]

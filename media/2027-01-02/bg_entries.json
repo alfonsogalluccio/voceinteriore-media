@@ -1,0 +1,45 @@
+[
+ {
+  "soggetto": "coppia che cammina di notte verso la città",
+  "ambientazione": "città di notte",
+  "palette": "blu notte",
+  "luce": "luci della città",
+  "tono": "dark",
+  "concept": "clip:coppia-strada-citta-notte",
+  "prospettiva": "video reale",
+  "composizione": "video reale",
+  "layout": "alto",
+  "font": "serif_i",
+  "date": "2027-01-02",
+  "item": "carosello slide 1 (YT/IG/TikTok)"
+ },
+ {
+  "soggetto": "macchie di acquerello",
+  "ambientazione": "carta artistica",
+  "palette": "salvia",
+  "luce": "chiara diffusa",
+  "prospettiva": "piatta",
+  "composizione": "macchie libere",
+  "tono": "light",
+  "concept": "acquerello",
+  "variant": 1,
+  "layout": "centro",
+  "font": "serif",
+  "date": "2027-01-02",
+  "item": "carosello slide 2 (YT/IG/TikTok)"
+ },
+ {
+  "soggetto": "raggi di sole nella foresta",
+  "ambientazione": "bosco con nebbia",
+  "palette": "verde",
+  "luce": "raggi tra gli alberi",
+  "tono": "dark",
+  "concept": "clip:raggi-sole-bosco",
+  "prospettiva": "video reale",
+  "composizione": "video reale",
+  "layout": "centro",
+  "font": "serif_i",
+  "date": "2027-01-02",
+  "item": "carosello slide 6 (YT/IG/TikTok)"
+ }
+]
